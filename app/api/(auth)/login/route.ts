@@ -1,4 +1,4 @@
-// Define a type for the user
+
 interface User {
   email: string;
   password: string;
@@ -14,7 +14,7 @@ const users: User[] =
 // POST handler to log the user in
 export async function POST(
   req: Request,
-  res: Response
+  
 ) {
   const body =
     await req.json();
@@ -74,18 +74,18 @@ export async function POST(
   );
 }
 
-// GET handler to return all users (if needed)
-export async function GET(
-  req: Request
-) {
-  return new Response(
-    JSON.stringify(
-      {
-        users,
-      }
-    ),
-    {
-      status: 200,
-    }
-  );
-}
+
+// export async function GET(
+//   req: Request
+// ) {
+//   return new Response(
+//     JSON.stringify(
+//       {
+//         users,
+//       }
+//     ),
+//     {
+//       status: 200,
+//     }
+//   );
+// }

@@ -1,8 +1,8 @@
 import usersData from "../../../administrators.json"
 
-let users = [...usersData]; // ასე ქმნი ასლს, რომელსაც უკვე შეგიძლია შეცვლა
+const  users = [...usersData]; // ასე ქმნი ასლს, რომელსაც უკვე შეგიძლია შეცვლა
 
-export async function GET(req: Request) {
+export async function GET() {
   return Response.json({ users });
 }
 
