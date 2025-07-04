@@ -1,0 +1,32 @@
+.text{
+color: #C7C7C7!important;
+font-family: "TBC Contractica";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px; /* 185.714% */
+}
+.gamogvyevi{
+color: #C7C7C7!important;
+font-family: Poppins;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 36px; /* 257.143% */
+}
+.span{
+  color: #FFF!important;
+font-family: "TBC Contractica CAPS";
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.content{
+color: #C7C7C7!important;
+font-family: "TBC Contractica";
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}

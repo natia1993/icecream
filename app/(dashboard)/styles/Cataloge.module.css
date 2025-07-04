@@ -1,0 +1,55 @@
+.cataloge{
+  width: 260px;
+  color: #D1009D!important;
+  font-family: "Mersad CAPS";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  margin:0 auto;
+  margin-top:120px;
+}
+.imageProducts{
+ width: 256px;
+height: 217px;
+flex-shrink: 0;
+}
+.items{
+  margin-top:10px;
+  border-radius: 16px;
+ background: #003A46!important;
+ width: 256px;
+/* height: 217px; */
+flex-shrink: 0;
+}
+.description{
+color: #FFF!important;
+text-align: center;
+font-family: "TBC Contractica";
+font-size: 12px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.name{
+  color: #FFF!important;
+font-family: "Mersad CAPS";
+font-size: 24px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
+.price{
+  color: #D30EA2!important;
+text-align: center;
+font-family: "Mersad CAPS";
+font-size: 24px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
+.arrow{
+  width: 68px;
+height: 68px;
+flex-shrink: 0;
+}

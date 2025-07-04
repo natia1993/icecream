@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+*
+{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  /* background-color:#F8E7F3 */
+}
+.main-section{
+    background-color:#F8E7F3 
+}

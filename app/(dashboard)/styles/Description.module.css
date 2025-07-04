@@ -1,0 +1,75 @@
+.text{
+width: 562px;
+flex-shrink: 0;
+font-family: "Mersad CAPS";
+font-size: 40px;
+font-style: normal;
+font-weight: 700;
+
+}
+.namdvili{
+color: #04AED2!important;
+
+line-height: normal;
+}
+.gemo{
+color: #D1009D!important;
+
+line-height: normal;
+}
+.sheqmna{
+width: 423px;
+height: 97.4px;
+flex-shrink: 0;
+color: #001F25!important;
+font-family: "TBC Contractica";
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.shesvla{
+  width:  225px;
+flex-shrink: 0;
+color: #04AED2!important;
+font-family: "TBC Contractica CAPS";
+font-size: 16px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+padding: 12px 24px;
+}
+.shesvla:hover {
+  background-color: #044b5a!important;
+  color: #C0F7FC;
+}
+.ice{
+width: 185.495px;
+height: 425.991px;
+transform: rotate(4.984deg);
+flex-shrink: 0;
+aspect-ratio: 185.50/425.99;
+}
+.main{
+  margin-top:125px;
+}
+.cooker{
+width: 430px;
+height: 396px;
+}
+.address{
+  color: rgba(0, 21, 25, 0.80)!important;
+font-family: "TBC Contractica";
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 149.8%; /* 26.964px */
+}
+.gayidvebi{
+color: #04AED2!important;
+font-family: "TBC Contractica CAPS";
+font-size: 32px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+}

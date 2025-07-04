@@ -1,0 +1,101 @@
+.color {
+  display: flex;
+  color: #F8E7F3;
+  font-family: "TBC Contractica";
+  font-size: 14px;
+  font-weight: 400;
+  line-height: normal;
+  justify-content: space-between;
+  background-color: #003A46;
+  width: 80%;
+  height: 48px;
+  align-items: center;
+  padding: 0 10%;
+  
+  /* gap: 740px;  -- ეს აქ აღარ გჭირდება */
+}
+.label{
+color: #003A46;
+font-family: "TBC Contractica";
+font-size: 14px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.input{
+width: 379px;
+height: 31px;
+flex-shrink: 0;
+border-radius: 5px;
+border: 1px solid #04AED2;
+}
+.button{
+color: #FFF;
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+border-radius: 8px;
+background: #04AED2;
+display: inline-flex;
+padding: 12px 24px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+border:none;
+width: 63px;
+height: 13px;
+
+margin:20px auto;
+}
+
+ .div {
+  display: flex;
+  flex-direction: column; /* ან row, შენს კონტროლზეა */
+  justify-content: center; /* ვერტიკალური ცენტრი */
+  align-items: center; /* ჰორიზონტალური ცენტრი */
+  margin-top:80px;
+   /* სავსე ეკრანის სიგანე (შეგიძლიათ ეს დაარედაქტიროთ) */
+}
+
+
+.flex{
+  display:flex;
+  flex-direction: column;
+  margin-top:15px;
+}
+.h1{
+ color: #04AED2;
+text-align: center;
+font-family: "TBC Contractica CAPS";
+font-size: 50px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.ukan{
+  width: 30px;
+height: 11px;
+display: flex;
+padding: 9.405px 18.811px;
+justify-content: center;
+align-items: center;
+gap: 7.838px;
+border-radius: 6.27px;
+border: 0.549px solid #76E5FC;
+color: #76E5FC;
+font-family: "TBC Contractica CAPS";
+font-size: 10.973px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.registry{
+  display:flex;
+  gap:12px;
+  margin-top:-32px;
+}
+.input:focus{
+  outline:none;
+}

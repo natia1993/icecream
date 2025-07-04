@@ -1,0 +1,28 @@
+.product{
+color: #F8E7F3!important;
+font-family: "TBC Contractica";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.glase{
+color: #C0F7FC!important;
+text-align: center;
+font-family: "Mersad CAPS";
+font-size: 21.333px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.registry{
+display: inline-flex;
+padding: 14px 324px 13px 65px;
+align-items: center;
+color: #AAA!important;
+font-family: "TBC Contractica";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
