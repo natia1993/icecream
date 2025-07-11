@@ -1,0 +1,173 @@
+.secparent {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 807px;
+  background: #003A46;
+  border-radius: 6px;
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.10),
+              0px 1px 3px 0px rgba(0, 0, 0, 0.10);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-left: -203px;;
+}
+
+.headPar {
+ display: flex;
+  /* gap: 312px;
+  justify-content: space-between; */
+  width: 100%;
+  /* margin: 10px 0; */
+}
+
+.headchart {
+  color: #FFFFFF;
+  font-family: "TBC Contractica CAPS", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.mainBox {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 100px 120px 106px;
+  gap: 10px;
+  padding: 10px 20px;
+  background: #858585;
+  border-radius: 6px;
+  opacity: 0.3;
+  color: #FFFFFF;
+  font-family: "TBC Contractica CAPS", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 100px 120px 106px;
+  gap: 10px;
+  align-items: center;
+  padding: 0 20px;
+  border-bottom: 1px solid white;
+  min-height: 40px;
+}
+
+.span {
+  color: #FFFFFF;
+  font-family: "TBC Contractica", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+  display: inline-block;
+}
+
+/* სტატუსის ფერადი თეგები */
+.green, .blue, .yellow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 22px;
+  width: 100%;
+  max-width: 73px;
+  border-radius: 35px;
+  color: #FFFFFF;
+  font-family: "TBC Contractica", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.green {
+  background-color: rgba(0, 171, 85, 0.3);
+}
+.green1{
+color: rgba(0, 171, 85, 0.3);
+fill:rgba(0, 171, 85, 0.3);
+}
+.blue1{
+color: #14508F;
+fill:#14508F;
+}
+
+.blue {
+  background-color: #14508F;
+}
+
+.yellow {
+  background-color: #7E7900;
+}
+.yellow1{
+  color: #7E7900;
+   fill: #7E7900;
+}
+
+/* ღილაკი "დეტალები" */
+.detail {
+  width: 106px;
+  height: 24px;
+  padding: 0;
+  border-radius: 6px;
+  border: 0.5px solid #000000;
+  background-color: transparent;
+  color: #FFFFFF;
+  font-family: "TBC Contractica", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.2s ease;
+}
+
+.detail:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+.sum{
+  margin-bottom: 135px;
+}
+.detailsSection{
+  position:absolute;
+  right:450px;
+  top:150px;
+  z-index: 999;
+  border-radius: 12px;
+border: 1px solid #04AED2;
+background: #003A46;
+width: 395px;
+height: 395px;;
+}
+.paratext{
+  color: #FFF;
+font-family: "TBC Contractica CAPS";
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+border-bottom: 1px solid #04AED2 ;
+}
+.span1{
+  color: #FFF;
+font-family: "TBC Contractica";
+font-size: 12px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.circle{
+  display: flex;
+  gap:3px;
+}

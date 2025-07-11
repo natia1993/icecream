@@ -34,6 +34,7 @@ export default function Page() {
     } else {
       // შეცდომა
       alert(data.message || 'Login failed');
+   
     }
   };
 

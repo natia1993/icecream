@@ -99,3 +99,7 @@ line-height: normal;
 .input:focus{
   outline:none;
 }
+.body{
+  background-color: #F8E7F3;
+  height:100vh;
+}

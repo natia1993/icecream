@@ -1,0 +1,163 @@
+'use client';
+
+import ReactECharts from 'echarts-for-react';
+
+export default function MyChart() {
+  const option = {
+    tooltip: {
+      trigger: 'axis'
+    },
+    legend: {
+      data: ['რძე', 'მარწყვი', 'შაქარი'],
+      top: 10,
+      icon: 'none',
+      itemWidth: 0,
+      itemHeight: 0,
+      left: 'center',
+      orient: 'horizontal',
+      itemGap: 40,
+      formatter: function (name: string) {
+        if (name === 'რძე') return '{milk|რძე}';
+        if (name === 'მარწყვი') return '{straw|მარწყვი}';
+        if (name === 'შაქარი') return '{sugar|შაქარი}';
+        return name;
+      },
+      textStyle: {
+        rich: {
+          milk: {
+             color: '#B2DF8A',
+            fontFamily: 'BPG Glaho',
+            fontSize: 12
+          
+          },
+          straw: {
+            color: '#A6CEE3',
+            fontFamily: 'BPG Glaho',
+            fontSize: 12
+          },
+          sugar: {
+             color: '#1F78B4',
+            fontFamily: 'BPG Glaho',
+            fontSize: 12
+          }
+        }
+      }
+    },
+    grid: {
+      left: '0%',
+      right: '4%',
+      bottom: '8%',
+      containLabel: true
+    },
+    xAxis: {
+      type: 'category',
+      boundaryGap: false,
+      data: ['','8 აპრილი',''], // მხოლოდ 8 აპრილი დატოვეთ
+      axisLine: {
+        lineStyle: {
+          color: '#ffffff'
+        }
+      },
+      axisLabel: {
+        color: '#ffffff',
+       formatter: function(value: string) {
+            if (value.trim() === "8 აპრილი") {
+            return "8 აპრილი";
+             } else {
+            return "";
+           }
+          }
+      }
+    },
+    yAxis: {
+      type: 'value',
+      axisLine: {
+        lineStyle: {
+          color: '#ffffff'
+        }
+      },
+      axisLabel: {
+        color: '#ffffff'
+      },
+      splitLine: {
+        lineStyle: {
+          color: '#444'
+        }
+      }
+    },
+    series: [
+      {
+        name: 'რძე',
+        data: [105, 150,  150],
+        type: 'line',
+        smooth: true,
+        lineStyle: {
+          color: '#B2DF8A'
+        },
+        markLine: {
+          symbol: 'none',
+          label: {
+            show: true,
+            formatter: '',
+            color: '#ffffff',
+            fontSize: 14,
+            position: 'insideEndTop'
+          },
+          lineStyle: {
+            color: '#ffffff',
+            type: 'solid',
+            width: 2
+          },
+          data: [{ xAxis: '8 აპრილი' }]
+        },
+        markPoint: {
+          symbol: 'circle',
+          symbolSize: 8,
+          itemStyle: {
+            color: '#B2DF8A'
+          },
+          data: [{ name: 'მონიშვნა',  xAxis: '8 აპრილი', yAxis: 80 }]
+          // value 80 წავშალე
+        }
+      },
+      {
+        name: 'მარწყვი',
+        data: [95, 205, 350],
+        type: 'line',
+        smooth: true,
+        lineStyle: {
+          color: '#A6CEE3'
+        },
+        markPoint: {
+          symbol: 'circle',
+          symbolSize: 8,
+          itemStyle: {
+            color: '#A6CEE3'
+          },
+          data: [{ name: 'მონიშვნა',  xAxis: '8 აპრილი', yAxis: 180 }]
+          // value 180 წავშალე
+        }
+      },
+      {
+        name: 'შაქარი',
+        data: [10, 210, 30, ],
+        type: 'line',
+        smooth: true,
+        lineStyle: {
+          color: '#1F78B4'
+        },
+        markPoint: {
+          symbol: 'circle',
+          symbolSize: 8,
+          itemStyle: {
+            color: '#1F78B4'
+          },
+          data: [{ name: 'მონიშვნა', xAxis: '8 აპრილი', yAxis: 300 }]
+          // value 300 წავშალე
+        }
+      }
+    ]
+  };
+
+  return <ReactECharts option={option} style={{ height: '287.94px', width:'422px', maxWidth:'800px', margin:'68px auto', backgroundColor:"#001519", borderRadius:"6px"}} />;
+}  

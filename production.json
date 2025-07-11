@@ -1,0 +1,31 @@
+[
+  {
+    "stage": "ინგრედიენტების მომზადება",
+    "status": "დასრულდა",
+    "statusColor": "green",
+    "count": 1200,
+    "note":""
+  },
+  {
+    "stage": "არევა / შერევა",
+    "status": "მზადდება",
+    "statusColor": "blue",
+    "count": 800,
+    "note":"*დასრულდება 14:00-ზე"
+  },
+  {
+    "stage": "გაყინვა / შეფუთვა",
+    "status": "შეფუთვა",
+    "statusColor": "yellow",
+    "count": 0,
+    "note":"*პროცესის დაწყება 14:30-ზეა დაგეგმილი"
+    
+  },
+   {
+    "stage": "არევა / შერევა",
+    "status": "შეფუთვა",
+    "statusColor": "yellow",
+    "count": 800,
+    "note":""
+    }
+]

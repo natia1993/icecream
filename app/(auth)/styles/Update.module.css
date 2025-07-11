@@ -1,0 +1,198 @@
+.secparent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* ვაკეთებთ რომ ცენტრში იყოს */
+ /* გვერდის სრულ სიმაღლეზე გადაყავს */
+  width: 100%;
+  padding: 0 10px; /* პატარა padding დამატება რომ არ იყოს გადაფარული */
+  box-sizing: border-box; /* ყველა ელემენტისთვის ნორმალური ზომის გათვლა */
+  background: #003A46;
+  width: 807px;
+height: 439px;
+flex-shrink: 0;
+}
+
+.card {
+
+ /* მაქსიმალური სიგანე */
+ margin:0;
+ padding:0;
+ box-sizing: border-box;
+
+  border-radius: 6px;
+  padding: 20px;
+  box-sizing: border-box;
+  box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.10),
+              0px 1px 3px 0px rgba(0, 0, 0, 0.10);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px; /* დამატებითი ადგილი სხვა ელემენტებისთვის */
+}
+
+.headPar {
+
+
+  width: 100%;
+ color:white;
+
+ padding:0;
+ box-sizing: border-box; 
+ margin-top:-150px;
+ margin-left:20px;
+}
+
+.mainBox {
+  width: 100%;
+ width: 767px;
+  height: 44px;
+  display: grid;
+  grid-template-columns: 1fr 100px 120px 106px;
+  gap: 10px;
+  background: #858585;
+  border-radius: 6px;
+  opacity: 0.3;
+  color: #FFFFFF;
+  font-family: "TBC Contractica CAPS", sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+   /* ნელი წასვლა */
+}
+
+.container {
+  width: 100%;
+  max-width: 720px;
+  height: 44px;
+  display: grid;
+  grid-template-columns: 1fr 209px 180px 136px;
+  gap: 10px;
+  align-items: center;
+  padding: 0 20px;
+  border-bottom: 1px solid white;
+  color: #FFF;
+text-align: center;
+font-family: "TBC Contractica";
+font-size: 14px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.flex{
+  display:flex;
+  gap:3px;
+}
+.green {
+ color: rgba(0, 171, 85, 0.3);
+  font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+cursor:pointer;
+
+}
+.blue{
+ color: #71AFF0;
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+cursor:pointer;
+}
+
+.yellow {
+color: #7E7900;
+  font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+cursor:pointer;
+}
+.box{
+  width: 400px;
+height: 349px;
+border-radius: 12px;
+background: #003A46;
+position:absolute;
+top:55px;
+left:400px;
+padding-left:100px;
+display:flex;
+flex-direction:column;
+gap:17px;
+
+;
+}
+.update, .cancel{
+  width: 129px;
+height: 36px;
+flex-shrink: 0;
+display:flex;
+gap:3px;
+color: rgba(255, 255, 255, 0.90);
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+text-align: center;
+display: flex;
+gap:3px;
+align-items: center;
+justify-content: center;
+}
+.update{
+  background-color:#001519
+}
+.cancel{
+  background-color:transparent;
+  border-radius: 6px;
+border: 1px solid rgba(255, 255, 255, 0.80);
+}
+.buttons{
+  display:flex;
+  gap:10px;
+}
+.lilac{
+  color: #C76EFA;
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+cursor:pointer;
+}
+.red{
+  color: #F00;
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+cursor:pointer;
+}
+.status{
+  color: #FFF;
+font-family: "TBC Contractica CAPS";
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+margin:0;
+padding:0;
+box-sizing: border-box;
+}
+.para{
+  color: rgba(255, 255, 255, 0.80);
+font-family: "TBC Contractica CAPS";
+font-size: 16px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+margin:0;
+padding:0;
+border-radius: border-box;
+}

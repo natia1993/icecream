@@ -1,0 +1,23 @@
+[
+  {
+    "ingredient": "რძე",
+    "status": "საკმარისია",
+    "statusColor": "green",
+    "date": "4 დღე",
+    "amount": "200ლ"
+  },
+  {
+    "ingredient": "შაქარი",
+    "status": "შესავსები",
+    "statusColor": "yellow",
+    "date": "1 დღე",
+    "amount": "50 კგ"
+  },
+  {
+    "ingredient": "არომატიზატორი(მარწყვი)",
+    "status": "კრიტიკული",
+    "statusColor": "red",
+    "date": "< 1 დღე",
+    "amount": "10ლ"
+  }
+]

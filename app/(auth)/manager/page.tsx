@@ -1,35 +1,32 @@
-'use client';  
-
+'use client';
 import React, { useState } from 'react';
-import { useRouter } from 'next/navigation'; 
 import styles from "../styles/Manage.module.css";
 import Link from 'next/link';
+import { useRouter } from 'next/navigation'; // router-ში გადასვლა
 
 export default function Page() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
-  const router = useRouter(); 
+  const router = useRouter();
 
   // მენეჯერის ელ. ფოსტა და პაროლი
   const managerEmail = "manager@yahoo.com";
   const managerPassword = "manager123";
 
-  // ფორმის გადაგზავნის ლოგიკა
+
+
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault(); // თავიდან აცილება დეფოლტური ფორმის გადაგზავნის
-    
-    // შემოწმება, თუ ელ-ფოსტა და პაროლი სწორი გახლავთ
+
     if (email === managerEmail && password === managerPassword) {
-      // მონაცემები სწორია - გადავიყვანოთ მენეჯერის პანელზე
-      router.push('/manager-dashboard');  // Next.js router used to redirect
-    } else {
-      // თუ მონაცემები არასწორია - ალერტი
-      alert('არასწორი ელ-ფოსტა ან პაროლი');
+      // მენეჯერისთვის რუტი
+      router.push('/ManagerPage');
     }
   };
 
   return (
     <>
+    <section className={styles.body}>
       <header className={styles.color}>
         <div>მენეჯერი</div>
         <div><Link className={styles.ukan} href="/">უკან</Link></div>
@@ -45,7 +42,7 @@ export default function Page() {
               type="text"
               id="email"
               value={email}
-              onChange={(e) => setEmail(e.target.value)}
+              onChange={(e) => setEmail(e.target.value)} // Email-ის ცვლილების დაჭერა
             />
           </div>
 
@@ -56,13 +53,14 @@ export default function Page() {
               type="password"
               id="password"
               value={password}
-              onChange={(e) => setPassword(e.target.value)}
+              onChange={(e) => setPassword(e.target.value)} // Password-ის ცვლილების დაჭერა
             />
           </div>
 
           <button className={styles.button} type="submit">შესვლა</button>
         </form>
       </div>
+      </section>
     </>
   );
 }
