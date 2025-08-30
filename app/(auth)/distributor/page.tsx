@@ -20,7 +20,7 @@ export default function Page() {
 
     if (email === distributorEmail && password === distributorPassword) {
      
-      router.push('/distributor-dashboard');  // Next.js router used to redirect
+      router.push('/distributor-page');  // Next.js router used to redirect
     } else {
      
       alert('არასწორი ელ-ფოსტა ან პაროლი');

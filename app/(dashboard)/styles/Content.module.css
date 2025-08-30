@@ -1,50 +1,92 @@
-.escimo{
- border-radius: 24px;
- position:absolute;
- width: 380px;
-height: 348px;
-flex-shrink: 0;
-top:72px;
-left:30px;
- 
+.escimo {
+  border-radius: 24px;
+  width: 310.295px; /* სურათის სიგანე */
+  height: 284.165px; /* სურათის სიმაღლე */
+  flex-shrink: 0; /* არ უნდა縮縮ი */
+  margin-top: -25px; /*  Absolute ადგილას margin-top */
+  margin: 25px  auto;
+  display:block;
 }
-.product{
-width: 247px;
-height: 23px;
 
-color: #F8E7F3!important;
-text-align: center;
-font-family: "TBC Contractica CAPS";
-font-size: 24px;
-font-style: normal;
-font-weight: 900;
-line-height: normal;
-position:absolute;
-width: 100%;
+.product {
+  color: #F8E7F3!important;
+  text-align: center;
+  font-family: "TBC Contractica CAPS";
+  font-size: 24px;
+  font-weight: 900;
+  width: 100%;
+  text-align: center;
+  
+}
 
+.content {
+  width: 100%; /* მაქსიმალური სიგანე */
+  max-width: 361px; /* მაქსიმალური სიგანე */
+  color: #C6C4D0!important;
+  font-family: "TBC Contractica";
+  font-size: 14px;
+  font-weight: 400;
+
+    margin: 25px  auto;
+  display:block;
 }
-.content{
-width: 361px;
-height: 51px;
-flex-shrink: 0;
-color: #C6C4D0!important;
-font-family: "TBC Contractica";
-font-size: 14px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;
-margin-top:442px;
-margin-left:30px;
+
+.parent-box {
+  display: flex;
+  flex-direction: row; /* ძირითადად ორიგინალური განლაგება */
+  flex-wrap: wrap; /* ნება დართე ელემენტებს აიყვანონ ახალი ხაზები */
+  justify-content: center;
+  align-items: center;
+  width: 100%; /* ეს ძალიან მნიშვნელოვანი */
+  max-width: 1120px; /* მაქსიმალური სიგანე */
+  height: auto; /* სიმაღლე ავტომატურად */
+  padding: 99px 91px 100px 90px;
 }
-.parent-box{
-display: flex;
-width: 1120px;
-height: 722px;
-padding: 99px 91px 100px 90px;
-justify-content: center;
-align-items: center;
-flex-shrink: 0;
+
+
+.div {
+  margin-top: 155px;
+  width: 100%; /* ფიქსირებული სიგანე მოშორებული */
 }
-.div{
-  margin-top:155px;
+
+/* რეპონსიური დინამიკა */
+@media (max-width: 768px) {
+  .div {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .parent-box {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    height: auto; /* სიმაღლე არ არის ფიქსირებული */
+     justify-content: center;
+  }
+
+  .icecream {
+    width: 100%; /* მაქსიმალური სიგანე */
+    max-width: 359px;
+    height: auto;
+    flex-shrink: 0;
+  }
+
+  .escimo {
+   width: 310.295px; /* გამორჩეული ზომა */
+    height: 284.165px; /* გამორჩეული სიმაღლე */
+    margin-top: 0; /* სურათს აღარ ექნება ნეგატიური მარჟინი */
+    margin-left: auto; /* ჰორიზონტალური ცენტრი */
+    margin-right: auto;
+   
+  }
+
+  .content {
+    width: 100%;
+    max-width: 294px;
+    font-size: 12.633px;
+    margin-top: 10px;
+  }
 }

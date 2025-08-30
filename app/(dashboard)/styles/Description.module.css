@@ -28,28 +28,120 @@ font-style: normal;
 font-weight: 400;
 line-height: normal;
 }
-.shesvla{
-  width:  225px;
-flex-shrink: 0;
-color: #04AED2!important;
-font-family: "TBC Contractica CAPS";
-font-size: 16px;
-font-style: normal;
-font-weight: 900;
-line-height: normal;
-padding: 12px 24px;
+
+.shesvla {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 20vw; /* 40% from screen width */
+  height: 10vh; /* 10% from screen height */
+  padding: 12px 24px;
+  background-color:transparent;
+  color:#04AED2;
+ 
+  font-family: "TBC Contractica CAPS";
+  font-size: 16px;
+  font-weight: 900;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: absolute;
+  top: 80%;
+  left: 30%;
+  transform: translateX(-50%); /* Centers the button horizontally */
 }
 .shesvla:hover {
   background-color: #044b5a!important;
   color: #C0F7FC;
 }
-.ice{
-width: 185.495px;
-height: 425.991px;
-transform: rotate(4.984deg);
-flex-shrink: 0;
-aspect-ratio: 185.50/425.99;
+.images {
+  position: relative; /* ეს უნდა იყოს, რომ absolute ელემენტმა გაიგოს, სად უნდა განალაგდეს */
+  display: flex;
+ width:400px;
+ height:500px;
 }
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  min-height: 100vh;
+}
+
+/* მთავარი ყუთი */
+.mainbox {
+  display: flex;
+  gap: 65px;
+  background-color: #0d0d0d;
+  align-items: center;
+  justify-content: center;
+  height: 521px;
+  width: 1120px;
+  border-radius: 1rem;
+}
+
+/* ტექსტის ყუთი */
+.textbox {
+  width: 498px;
+  height: 521px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  border-radius: 1rem;
+  gap: 10px;
+  padding: 1.5rem;
+}
+
+/* ტიტულის სტილი */
+.title {
+  font-size: 32px;
+  color: #c6c4d0;
+  width: 100%;
+  height: 75px;
+  text-align: center;
+}
+
+/* ტექსტის პარაგრაფი */
+.descriptiontext {
+  display: block;
+  height: 286px;
+  text-align: left;
+  line-height: 1.6;
+}
+
+/* სურათის ყუთი */
+.imagebox {
+  width: 440px;
+  height: 523px;
+}
+
+/* სურათის სტილი */
+.cooker {
+  border-radius: 1rem;
+}
+.ice {
+  width: 185.495px;
+  height: 425.991px;
+  transform: rotate(4.984deg);
+  flex-shrink: 0;
+  aspect-ratio: 185.50/425.99;
+  position: absolute; /* absolute პოზიცია */
+  top: 0;  /* დაამატეთ, თუ არ გსურთ გვერდზე წასვლა */
+  left: 10px; /* იგივე აქ */
+  z-index: 1; 
+}
+
+.ice1 {
+  width: 166.431px;
+  height: 403.064px;
+  transform: rotate(-13.882deg);
+  flex-shrink: 0;
+  aspect-ratio: 166.43/403.06;
+  position: absolute;
+  top: 50px; /* აქ დააყენეთ საჭირო top/left */
+  left: -30px; /* შეგიძლიათ შეცვალოთ პოზიცია */
+ 
+}
+
 .main{
   margin-top:125px;
 }
@@ -72,4 +164,135 @@ font-size: 32px;
 font-style: normal;
 font-weight: 900;
 line-height: normal;
+}
+.absolute{
+  position:absolute;
+  top:400px;
+  left:500px;
+}
+@media (max-width:768px){
+  .main{
+    flex-direction:column;
+    align-items: center;
+    width:100%;
+  }
+  .container{
+    width:100%;
+  }
+  .text{
+   width:100%;
+   flex-shrink: 0;
+   font-size: 27px;
+   font-weight: 300;
+   line-height: normal;
+  }
+  .sheqmna{
+  max-width: 272px;
+height: 113px;
+flex-shrink: 0;
+color: #001F25;
+font-family: "TBC Contractica";
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+  }
+ .shesvla {
+    width: 40vw; /* Adjust width for smaller screens */
+    height: 8vh; /* Adjust height for smaller screens */
+    top: 75%; /* Adjust position for smaller screens */
+    left:50%;
+  }
+.images{
+  max-width:300px;
+  height:300px;
+}
+.ice{
+  max-width: 108.805px;
+height: 250.018px;
+transform: rotate(4.981deg);
+flex-shrink: 0;
+aspect-ratio: 108.81/250.02;
+left:30px;
+top:45px;
+}
+.ice1{
+  max-width: 97.884px;
+height: 236.593px;
+transform: rotate(-13.9deg);
+flex-shrink: 0;
+aspect-ratio: 97.88/236.59;
+left:3px;
+}
+.container {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    /* width: 358px; */
+height: 862px;
+flex-shrink: 0;
+margin:auto;
+  }
+
+  /* მთავარი ყუთი */
+  .mainbox {
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    height: auto;
+    padding: 10px;
+  }
+
+  /* ტექსტის ყუთი */
+  .textbox {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    gap: 15px;
+  }
+
+  /* ტიტულის სტილი */
+  .title {
+    font-size: 24px; /* პატარა ზომა */
+    text-align: center;
+    /* width: 277px; */
+    height:96px;
+  }
+
+  /* ტექსტის სტილი */
+  .descriptiontext {
+    height: auto;
+    font-size: 14px; /* პატარა ზომა */
+    padding-right: 10px;
+    width: 100%;
+   height: 340px;
+   flex-shrink: 0;
+  }
+
+  /* სურათის ყუთი */
+  .imagebox {
+    width: 100%;
+  max-width: 290px; /* მაქსიმალური სიგანე */
+  height: auto; /* ავტომატურად სიმაღლე უნდა იყოს დამოკიდებული სიგანეზე */
+  text-align: center;
+  border-radius: 24px;
+  flex-shrink: 0;
+  }
+
+  .cooker {
+   width: 100%; /* სურათის სიგანე უნდა იყოს ყუთის სიგანის 100% */
+  height: auto; /* სიმაღლე ავტომატურად მიეწყობა სიგანეს */
+  max-width: 100%; /* სურათი არ უნდა გადავიდეს მის კონტეინერის ზომებზე */
+  max-height: 366px; /* მაქსიმალური სიმაღლე */
+  object-fit: contain
+  }
+  .absolute{
+    left:5px;
+    z-index:999;
+  }
+}
+@media (max-width:768px){
+ .cooker{
+  margin-top: 100px;
+ }
 }

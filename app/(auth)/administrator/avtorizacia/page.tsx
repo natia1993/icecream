@@ -25,16 +25,16 @@ export default function Page() {
     });
 
     const data = await response.json();
+    console.log(data)
     
     
     if (response.ok) {
       // წარმატებული ავტორიზაცია
      
-      router.push('/dashboard'); // გადამისამართება სარედაქტირო პანელში
+      router.push('/admin'); // გადამისამართება სარედაქტირო პანელში
     } else {
       // შეცდომა
       alert(data.message || 'Login failed');
-   
     }
   };
 

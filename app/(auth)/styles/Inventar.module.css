@@ -51,10 +51,11 @@ font-weight: 300;
 line-height: normal;
   }
 .container {
-    width: 720px;
+  width: 707px;
 height: 44px;
 flex-shrink: 0;
-  width: 100%;
+
+  /* width: 100%; */
   display: grid;
   grid-template-columns: 1fr 100px 120px 106px;
   gap: 10px;
@@ -112,8 +113,8 @@ display:flex;
 justify-content: center;
 align-items: center;
 gap:8px;
-margin-top: 90px;;
-margin-left:-100px;
+margin-top: 50px;
+/* margin-left:-100px; */
 cursor:pointer;
 
 }
@@ -130,6 +131,8 @@ flex-shrink: 0;
 background-color:#001519;
 display:flex;
 color:white;
+margin:0 auto;
+
 }
 .cancel{
 width: 122px;
@@ -206,4 +209,101 @@ background: #001519;
  margin: 0 auto;
  display:block; 
  color:white
+}
+@media (max-width:768px){
+  .card{
+   width:100%;
+    position:absolute;
+    top:400px;
+    left:0px;
+   
+  }
+  .mainBox{
+    width:80%;
+   margin-left:20px;
+  
+  }
+  .container{
+     width:100%;
+  }
+  .detailsSection{
+    position:absolute;
+    left:100px;
+    width:50%;
+    top:100px;
+    height:400px;
+  }
+  .input{
+    width:100%;
+  }
+  .input1{
+    width:100%;
+  }
+  .add, .cancel{
+    width:40%;
+   margin:0;
+   padding:0;
+   box-sizing: border-box;;
+
+  }
+  .buttonContainer{
+    gap:5%;
+  }
+  
+}
+@media (max-width:548px){
+ .mainBox {
+  /* width: 83%; */
+height: 44px;
+flex-shrink: 0;
+  display: grid;
+  grid-template-columns:1fr 1fr 1fr 1fr;
+  gap: 10px;
+  padding: 10px 20px;
+  background: #858585;
+  border-radius: 6px;
+  opacity: 0.3;
+ color: #FFF;
+ 
+
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+  }
+  .container {
+
+flex-shrink: 0;
+
+  /* width: 100%; */
+  display: grid;
+ grid-template-columns: 35% 18% 20% 17%;
+  gap: 10px;
+  align-items: center;
+  padding: 0 20px;
+  border-bottom: 1px solid white;
+  min-height: 40px;
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+.span {
+  color: #FFFFFF;
+  font-family: "TBC Contractica", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: normal;
+  text-align: center;
+  display: inline-block;
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+.mainBox span{
+ font-size:12px;
+}
+.span{
+  overflow: hidden;
+}
 }

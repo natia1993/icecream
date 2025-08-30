@@ -107,8 +107,8 @@ export default function Description() {
           სისტემაში
         </h3>
       </div>
-
-      <Image
+      <div className={styles.images}>
+    <Image
         className={
           styles.ice
         }
@@ -121,12 +121,25 @@ export default function Description() {
           300
         }
       />
+      <Image  className={
+          styles.ice1
+        }
+        src="/nayini1.png"
+        alt="ნაყინი"
+        width={
+          500
+        }
+        height={
+          300
+        }/>
+  </div>
+      
 
       {/* Show Role only if description is clicked and "first" is active */}
       {click.description &&
         activeComponent ===
           "first" && (
-          <div className="absolute">
+          <div className={styles.absolute}>
             <Role />
           </div>
         )}

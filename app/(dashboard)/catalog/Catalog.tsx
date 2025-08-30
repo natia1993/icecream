@@ -14,7 +14,7 @@ export default function Catalog() {
         კატალოგი
       </h1>
       <div
-        className={` flex flex-wrap  justify-center gap-[28px] text-center relative `}
+        className={`${styles.cataloge1} flex flex-wrap  justify-center gap-[28px] text-center relative `}
       >
         {data.catalog.map(
           (
@@ -66,7 +66,7 @@ export default function Catalog() {
           )
         )}
         <div
-          className={` absolute right-[100px] top-[120px] `}
+          className={`${styles.arrow} absolute right-[120px] top-[120px] `}
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -153,7 +153,7 @@ export default function Catalog() {
             </div>
           )
         )}
-        <div className="absolute right-[100px] top-[120px]">
+        <div className={` ${styles.arrow} absolute right-[120px] top-[120px]`}>
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="50"

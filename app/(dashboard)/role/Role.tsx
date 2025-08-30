@@ -5,7 +5,7 @@ import styles from "../styles/Role.module.css"
 
 export default function Role() {
   return (
-    <section className="w-[352px] h-[225px]">
+    <section className={ `${styles.role}w-[352px] h-[225px]`}>
       <div className="rounded-[12px] bg-[#001519] h-full flex flex-col justify-center items-center gap-3">
         <h1 className="text-white">თქვენი როლი?</h1>
         <ul className={`${styles.roles} w-[286px] flex flex-col gap-2.5`}>

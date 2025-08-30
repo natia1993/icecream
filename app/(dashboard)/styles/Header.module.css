@@ -26,3 +26,52 @@ font-style: normal;
 font-weight: 400;
 line-height: normal;
 }
+.button{
+  display: inline-flex;
+padding: 12px 24px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+border-radius: 27px;
+border: 0.7px solid #76E5FC;
+background: linear-gradient(180deg, #036073 0%, #05B4D9 100%);
+border:none;
+
+}
+.button:hover {
+  background-color: #D1009D !important; /* ვარდისფერი */
+  color: #ffffff; /* თეთრი ტექსტი */
+  transform: scale(1.02);
+}
+
+.nav a:hover{
+   color: #D1009D; 
+}
+
+.product1:hover{
+ 
+  color: #D1009D; /* ვარდისფერი */
+
+}
+.registry a:hover{
+    color: #369bed; 
+}
+@media (max-width: 768px){
+.registry, .product{
+  display:none;
+}
+.header{
+  gap:0px;
+  justify-content: space-between;
+  max-width: 768px;;
+}
+ .header button {
+    display: block !important; /* გამოიყენეთ important */
+    padding: 12px 24px; /* გაზარდეთ padding, რათა უფრო დიდი იყოს */
+    font-size: 16px; /* დავაწესოთ სწორი ზომა */
+    z-index:999;
+  }
+
+
+
+}

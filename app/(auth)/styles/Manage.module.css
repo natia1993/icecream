@@ -12,7 +12,12 @@
   align-items: center;
   padding: 0 10%;
   
+  
   /* gap: 740px;  -- ეს აქ აღარ გჭირდება */
+}
+.mainBox{
+  height:100vh;
+  background-color: #F8E7F3;;
 }
 .label{
 color: #003A46;
@@ -102,4 +107,33 @@ line-height: normal;
 .body{
   background-color: #F8E7F3;
   height:100vh;
+}
+@media (max-width: 768px) {
+  .input {
+    width: 100%; /* ვრცელდება მთელი სიგანე */
+    height: 40px; /* შეხმატებული სიმაღლე */
+  }
+
+  .button {
+    width: 100%; /* ბუტონის ზომა 100% */
+    padding: 12px; /* padding-ი ერთნაირად */
+  }
+
+  .h1 {
+    font-size: 30px; /* სათაურის ზომის შემცირება */
+  }
+
+  .label {
+    font-size: 12px; /* ლეიბლის ზომის შემცირება */
+  }
+
+  
+
+  .div {
+    margin-top: 20px; /* უფრო ახლოს მყოფი div */
+  }
+
+  .flex {
+    margin-top: 10px; /* უფრო ახლოს განლაგება */
+  }
 }

@@ -1,0 +1,264 @@
+/* მთლიანი ფორმის კონტეინერი */
+.formContainer {
+ width: 838px;
+height: 680px;
+  background-color: #003A46;  /* გარეთა ფონდი */
+  border-radius: 12px;  /* რბილი კიდეები */
+  padding: 25px;
+  box-sizing: border-box;
+  color: rgba(255, 255, 255, 0.60); /* ტექსტის ფერი */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* ჩრდილი */
+  position: absolute;;
+  top:5px;
+  z-index:999;
+}
+.inputField.error {
+  border: 2px solid red;  /* Red border to indicate error */
+}
+.inputBox{
+  display:flex;
+  width:100%;
+   gap:23px;
+}
+.green {
+  color: green;
+}
+
+.blue {
+  color: blue;
+}
+
+.yellow {
+  color: yellow;
+}
+
+.violet {
+  color: purple;
+}
+
+.textBox{
+  display: flex;
+  flex-direction: column;
+  gap:11px;
+  box-sizing: border-box;
+ 
+}
+.textBox h3:first-child{
+  margin: 0;
+  padding: 0;
+   box-sizing: border-box;
+   color: #FFF;
+font-family: "TBC Contractica CAPS";
+font-size: 18px;
+font-style: normal;
+font-weight: 100;
+line-height: normal;
+
+}
+.textBox h3:nth-child(2){
+    margin: 0;
+  padding: 0;
+  color: #FFF;
+font-family: "TBC Contractica CAPS";
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+
+/* შიგთავსი: inner container */
+.innerContainer {
+  background-color: #001519!important; /* შიდა ფონდი */
+  border-radius: 6px;  /* რბილი კიდეები შიგნით */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* ფორმის სათაური */
+
+
+/* თითოეული ველის სტილი */
+.formField {
+  margin-bottom: 10px;
+}
+.status{
+  display:flex;
+  flex-direction: column;
+  gap:5px;
+  cursor:pointer
+}
+
+.space{
+  display:flex;
+  gap:5px;
+}
+/* ლეიბლის სტილი */
+.formField label {
+  display: block;
+  font-size: 14px;
+  /* margin-bottom: 8px; */
+  font-family: "TBC Contractica CAPS", sans-serif;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.60);
+}
+
+.inputField1 {
+  width: 387px;
+  height: 92px;
+  flex-shrink: 0;
+  background: #001519;
+  color: white;
+  padding-top: 5px;  /* Adds space from the top */
+  padding-bottom: 0px; /* Optional, controls bottom padding */
+  font-size: 16px; /* Font size */
+  line-height: 1.2; /* Controls the vertical spacing of the text */
+  text-align: start;  /* Ensures the text starts from the left */
+}
+.inputField1:focus{
+  outline: none;
+ border-color: #04FF80;
+}
+/* input ველების სტილი */
+.inputField {
+width: 387px;
+height: 24px;
+flex-shrink: 0;
+
+  height: 24px;  /* ნორმალური სიმაღლე */
+  padding: 10px;
+  font-size: 14px;
+    border-radius: 6px;
+     background: #001519;
+ 
+  color: rgba(255, 255, 255, 0.60); /* ტექსტის ფერი */
+  border-radius: 6px;  /* რბილი კიდეები */
+  box-sizing: border-box;
+  font-family: "TBC Contractica CAPS", sans-serif;
+  font-weight: 300;
+}
+
+/* focus მდგომარეობა */
+.inputField:focus {
+  outline: none;
+  border-color: #04FF80; /* focus დროს საზღვრის ფერი */
+}
+.containerflex{
+  display:flex;
+  gap:5px;
+}
+
+/* submit ღილაკის სტილი */
+.submitBtn {
+  display:flex;
+  gap:16px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 30px;;
+}
+
+.submitBtn button:first-child{
+  width: 166px;
+height: 36px;
+flex-shrink: 0;
+background-color: black;
+border-radius: 6px;
+color: rgba(255, 255, 255, 0.90);
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+display:flex;
+justify-content: center;
+align-items: center;
+gap:1px;
+}
+.submitBtn button:first-child:hover{
+  background-color: #0e7c921f;
+  cursor:pointer;
+}
+.submitBtn button:nth-child(2){
+  width: 122px;
+height: 36px;
+flex-shrink: 0;
+border-radius: 6px;
+border: 1px solid rgba(255, 255, 255, 0.80);
+background-color: transparent;
+color: rgba(255, 255, 255, 0.80);
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+display:flex;
+justify-content: center;
+align-items: center;
+gap:1px;
+cursor:pointer;
+
+}
+.submitBtn button:nth-child(2):hover{
+   background-color: #e1ecee1f;
+}
+
+
+/* submit ღილაკის focus მდგომარეობა */
+.submitBtn:focus {
+  outline: none;
+}
+ /* მალავს ზევით და ქვემოთ აწევის ისრებს */
+.formField input[type="number"] {
+  -moz-appearance: textfield; /* Firefox */
+  -webkit-appearance: none;   /* Chrome, Safari, Opera */
+  appearance: none;           /* Common across browsers */
+} 
+.inputNoSpin::-webkit-outer-spin-button,
+.inputNoSpin::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.errorMessage{
+  color:red
+}
+
+/* მობილურ მოწყობილობებზე ფორმის ზომის ოპტიმიზაცია */
+@media screen and (max-width: 480px) {
+  .formContainer {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .inputField {
+    font-size: 14px;
+  }
+
+  .submitBtn {
+    font-size: 14px;
+  }
+}
+@media screen and (max-width: 320px) {
+  .formContainer {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .inputField {
+    font-size: 14px;
+    width:80%;
+  }
+  .inputField1 {
+    font-size: 14px;
+    width:80%;
+  }
+
+  .submitBtn {
+    font-size: 14px;
+    
+  }
+  .submitBtn button:first-child {
+   width:80px;
+}
+ .submitBtn button:nth-child(2) {
+   width:80px;
+}
+}

@@ -1,11 +1,13 @@
-
+import usersData from "../../../../administrators.json"; 
 interface User {
   email: string;
   password: string;
 }
 
 // Import users and cast it to the correct type
-import usersData from "../../../../administrators.json"; // Your fake "database" from a JSON file
+// Your fake "database" from a JSON file
+
+
 
 // Cast usersData to type User[] to let TypeScript know its structure
 const users: User[] =
@@ -15,9 +17,13 @@ const users: User[] =
 export async function POST(
   req: Request,
   
+  
 ) {
   const body =
     await req.json();
+  //    users.push(
+  //   body as never
+  // );
 
   const findUser =
     users.find(

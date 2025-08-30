@@ -1,0 +1,127 @@
+.secparent {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+ 
+}
+
+.card {
+  background-color: #003a46;
+  border-radius: 6px;
+  padding: 30px;
+  width: 807px;
+  box-sizing: border-box;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.headPar {
+  margin-bottom: 8px;
+}
+
+.headchart {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+
+/* მთავარი განლაგება — მარცხნივ infoBox-ები, მარჯვნივ დიაგრამა */
+.mainSection {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 48px;
+  width: 100%;
+}
+
+/* მარცხენა მხარე: სამი infoBox */
+.headbox {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 246px;
+}
+
+/* მარჯვენა მხარე: დიაგრამა */
+.mychart {
+  width: 430px;
+  /* height: 300px; */
+  background-color: transparent;
+  border-radius: 8px;
+  
+ margin-top:-50px;
+ box-sizing: border-box;
+}
+/* .h1{
+  margin: 0;
+  padding: 0;
+   box-sizing: border-box;
+   margin-top: 20px;;
+} */
+.hr {
+  border: 1px solid #04AED2;
+  /* margin-top: 20px; */
+  background: #04AED2;
+  width: 210.23px;
+height: 1px;
+margin-left:-10px;;
+}
+
+.infoBox {
+  background-color: #001519;
+  border-radius: 6px;
+  padding: 12px;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+}
+
+.infoBox1 {
+  display: flex;
+  flex-direction: column;
+}
+
+.headchart3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 6px 0;
+}
+
+.headchart1 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0 0 4px 0;
+}
+
+.headchart2 {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+}
+@media (max-width: 768px) {
+  .mainSection {
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .card {
+    width: 100%;
+    padding: 20px;
+    position:absolute;
+    left:0;
+    top:380px;
+  }
+
+  .mychart {
+    width: 100%;
+    margin-top: 0;
+  }
+
+  .headbox {
+    width: 100%;
+  }
+}

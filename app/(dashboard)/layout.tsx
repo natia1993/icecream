@@ -47,17 +47,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body 
+      <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
         <main className="main-section">
-        <RoleProvider>
-          <Header />
-          {
-            children
-          }
-          <Footer />
-        </RoleProvider>
+          <RoleProvider>
+            <Header />
+            {
+              children
+            }
+            <Footer />
+          </RoleProvider>
         </main>
       </body>
     </html>

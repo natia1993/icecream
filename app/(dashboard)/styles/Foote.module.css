@@ -5,6 +5,7 @@ font-size: 14px;
 font-style: normal;
 font-weight: 400;
 line-height: 26px; /* 185.714% */
+width:416px;
 }
 .gamogvyevi{
 color: #C7C7C7!important;
@@ -13,6 +14,9 @@ font-size: 14px;
 font-style: normal;
 font-weight: 400;
 line-height: 36px; /* 257.143% */
+display: flex;
+flex-direction: column;
+  gap: 10px;
 }
 .span{
   color: #FFF!important;
@@ -29,4 +33,70 @@ font-size: 12px;
 font-style: normal;
 font-weight: 400;
 line-height: normal;
+width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+  color: #C7C7C7;
+  height: 65px;
+  margin-top: 16px; /* 4px, 1rem=16px */
+}
+.mainContainer{
+  display: flex;
+  gap: 189px;
+  width: 100%;
+  justify-content: around;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left:93px;
+}
+.container{
+   display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+@media (max-width: 768px) {
+  .mainContainer {
+    flex-direction: column; /* მთავარ კონტეინერში სვეტები თვალი-წაიყვანეთ, როცა ეკრანი პატარაა */
+    gap: 30px; /* ნაკლები间 ღარი */
+    padding-top: 20px; /* დამატებითი padding */
+    padding-bottom: 20px; /* დამატებითი padding */
+  }
+
+  .container {
+    flex-direction: column;
+    gap: 20px; /* 10px-ით გაორმაგება */
+    padding: 10px; /* padding-ის დამატება */
+  }
+
+  .content {
+    flex-direction: column; /* დაამატე ვერტიკალური განლაგება */
+    gap: 20px; /* 10px-ით გაზრდილი */
+    justify-content: flex-start; /* იწყება ზევიდან */
+    height: auto; /* სიმაღლე ავტომატურად */
+    padding-top: 10px; /* padding-ის დამატება */
+  }
+
+  .gamogvyevi {
+    gap: 15px; /* ინტერვალების გაზრდა */
+    padding:10px;
+  }
+
+  .text {
+    font-size: 14px; /* ტექსტის ზომის შენარჩუნება */
+    width: 100%; /* ტექსტი თავს მოუყვანა */
+    padding: 10px; /* padding-ის დამატება */
+  }
+
+  .span {
+    font-size: 18px; /* ძირითადი ტექსტის ზომის შენარჩუნება */
+    padding: 10px; /* padding-ის დამატება */
+  }
+  .parent{
+    margin-top:92px;
+  }
+  .mainContainer{
+
+  padding-left:23px;
+}
 }

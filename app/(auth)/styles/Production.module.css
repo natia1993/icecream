@@ -130,7 +130,7 @@ fill:#14508F;
   display: flex;
   justify-content: center;
   align-items: center;
-  transition: background 0.2s ease;
+  /* transition: background 0.2s ease; */
 }
 
 .detail:hover {
@@ -171,3 +171,102 @@ line-height: normal;
   display: flex;
   gap:3px;
 }
+@media (max-width: 768px) {
+  .card {
+    margin-left: 0;
+    width: 100%;
+    padding: 15px;
+  }
+
+  .mainBox {
+    grid-template-columns: 1fr; /* ერთი სვეტი */
+    gap: 15px;
+  }
+
+  .container {
+    grid-template-columns: 1fr; /* ერთი სვეტი */
+    padding: 0 5px;
+  }
+
+   .detailsSection {
+    width: 280px;
+    height: 280px;
+    right: 10px;
+    top: 60px;
+  } 
+  .detailsSection{
+  position: absolute;
+  top:100px;
+  height:380px;
+  left:10px;
+}
+.secparent{
+   position: absolute;
+   top:500px;
+   left:0;;
+  }
+  .headchart{
+    margin: 0 auto;
+  }
+
+  .headchart {
+    font-size: 14px;
+  }
+
+  .span, .span1 {
+    font-size: 10px;
+  }
+
+  .green, .blue, .yellow {
+    width: 100%;
+    max-width: none; /* ვერ იზღუდება სიგანით */
+    font-size: 10px;
+  }
+
+  .detail {
+    width: 100%;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .detailsSection {
+    width: 250px;
+    height: 250px;
+    right: 5px;
+    top: 40px;
+  }
+
+  .mainBox {
+    padding: 10px;
+  }
+
+  .span, .span1 {
+    font-size: 9px;
+  }
+
+  .green, .blue, .yellow {
+    font-size: 9px;
+  }
+
+  .detail {
+    width: 100%;
+    font-size: 9px;
+  }
+
+  .card {
+    padding: 10px;
+  }
+  .secparent{
+   position: absolute;
+   top:500px;
+   left:0;;
+  }
+    .detailsSection{
+  position: absolute;
+  top:100px;
+  height:380px;
+  left:10px;
+}
+
+} 

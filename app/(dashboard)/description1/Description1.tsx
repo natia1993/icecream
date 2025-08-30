@@ -5,20 +5,19 @@ import styles from "../styles/Description.module.css"
 export default function Description1() {
   return (
     // მთლიანი გვერდი, შუაში დალაგებული
-      
-    <div className="flex justify-center items-end min-h-screen  ">
+    <div className={styles.container}>
       
       {/* მთავარი ყუთი */}
-      <div className="flex gap-[65px]   bg-[#0d0d0d] items-center justify-center h-[521px] w-[1120px]  rounded-xl ">
+      <div className={styles.mainbox}>
         
         {/* ტექსტის ყუთი */}
-        <div className="w-[498px] h-[521px] flex flex-col text-white rounded-xl gap-10 p-6">
-          <h1 className="text-[32px] text-[#C6C4D0] w-full h-[75px] text-center">
+        <div className={styles.textbox}>
+          <h1 className={`${styles.title} w-full`}>
             <span className={styles.gemo}>სიყვარულით </span>
             შექმნილი ნაყინი — ჩვენი <span className={styles.namdvili}>ისტორია</span>
           </h1>
 
-          <span className="block h-[286px] text-left leading-relaxed">
+          <span className={styles.descriptiontext}>
             ჩვენი ისტორია დაიწყო პატარა საოჯახო სამზარეულოში, სადაც ნამდვილი გემოს ძიებამ პირველი რეცეპტი შექმნა. 
             წლების განმავლობაში ჩვენ ვცდილობდით გაგვეხალისებინა ტკბილი მომენტები ყველასთვის — ბავშვებისთვისაც და დიდებისთვისაც. 
             დღეს უკვე ჩვენი ნაყინი მზადდება საუკეთესო ინგრედიენტებით და ინოვაციური მეთოდებით, თუმცა არ ვკარგავთ მთავარი იდეის: 
@@ -27,8 +26,7 @@ export default function Description1() {
         </div>
 
         {/* სურათის ყუთი */}
-        <div className="w-[440px] h-[523px]   ">
-     
+        <div className={styles.imagebox}>
           <Image
             className={styles.cooker}
             src="/cooker.jpg"
@@ -36,11 +34,9 @@ export default function Description1() {
             width={380}
             height={348}
           />
-         
         </div>
 
       </div>
     </div>
-   
   )
 }

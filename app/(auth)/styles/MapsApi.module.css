@@ -1,0 +1,57 @@
+/* MapsApi.module.css */
+
+.map {
+   width: 100%;  /* რუკის სიგანე */
+  height: 300px; /* რუკის სიმაღლე */
+  background-image: url('/c4fdb9d693738d06991fd073d700272aed13fc8c (1).png'); /* ფონური სურათი */
+  background-size: cover; /* სურათის სრულად დაფარვა */
+  background-position: center; /* სურათის ცენტრში განთავსება */
+  border-radius: 8px; /* მრგვალი კუთხეები */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* ჩრდილი */
+  z-index: 1; /* საჭიროების მიხედვით */
+  position: relative; /* აუცილებელია `z-index` მუშაობისთვის */
+  /* overflow: hidden; */
+  
+}
+
+.marker {
+  width: 30px;
+  height: 30px;
+  background-color: #ff00ff; /* მარკერის ფერი */
+  border-radius: 50%; /* მრგვალი ფორმა */
+}
+
+.map-container {
+  position: relative; /* აუცილებელია რუკის ზედა ნაწილში */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.img{
+  position:absolute;
+  top:0;
+  width:300px!important;
+  height:300px!important;
+  z-index: 1000;
+  background-color: transparent;
+}
+.h1{
+  position:absolute;
+  z-index: 1000;
+  color: #FFF;
+font-family: "TBC Contractica";
+font-size: 14px;
+font-style: normal;
+font-weight: 1000;
+line-height: normal;
+color:rgb(223, 18, 185);
+top:250px;
+left:90px;
+}
+@media (max-width:768px){
+  .map{
+    position: absolute;
+    top:300px;
+    left:-150px;
+  }
+}

@@ -1,0 +1,170 @@
+.chatContainer{
+  /* width: 387px; */
+height: 51px;
+flex-shrink: 0;
+display:flex;
+width:100%;
+z-index:12000;
+height:auto;
+
+}
+.part1 {
+  width: 50%;
+  min-height: 215px;
+  border-radius: 12px;
+  border: 1px solid #667375;
+  background: #003A46;
+  padding-left: 10px;
+  color: rgba(255, 255, 255, 0.80);
+  border: 1px solid black;
+   display: flex;
+   flex-direction: column;
+   gap:10px;
+  /* Box Shadow */
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1), 0px 1px 3px rgba(0, 0, 0, 0.08);
+}
+.input{
+  background-color: rgba(238, 130, 238, 0.356);
+  position:absolute;
+  color:white;
+  left:30px;
+  width:130px;
+}
+
+.part2{
+  width: 257px;
+min-height: 215px;
+flex-shrink: 0;
+border-radius: 0 12px 12px 0;
+background: #001519;
+position:relative;
+  border: 1px solid black;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1), 0px 1px 3px rgba(0, 0, 0, 0.08);
+}
+.part2 button{
+width: 212px;
+height: 25px;
+flex-shrink: 0;
+position:absolute;
+background-color: transparent;
+border-radius: 170px;
+border: 1px solid #667375;
+color:white;
+top:176px;
+left:21px;
+}
+.iqsi{
+  width:20px;
+  height:20px;
+  position:absolute;
+  z-index:1000;
+  border-radius: 50%;
+  top:0;
+
+
+}
+.sendBox input{
+  position:absolute;
+  top:178px;
+  z-index: 999;
+  left:50px;
+}
+.sendBox input:focus{
+  outline:none;
+}
+.sendBox button span{
+   position:absolute;
+   left:170px;
+}
+.svgs {
+  position: relative;
+  width: 21px;
+  height: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center; /* მორგავს ცენტრში */
+  margin-top:5px;
+  z-index:999;
+
+}
+
+.svg1, .svg2 {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* უზრუნველყოფს, რომ იყოს ზუსტად ცენტრში */
+   z-index:999;
+}
+
+.svg2 {
+  transform: rotate(90deg) translate(-50%, -50%); /* 90 გრადუსით შემობრუნება */
+  left:-40%;
+  top:65%;
+}
+.send{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.selectedCustomer{
+  color: rgba(255, 255, 255, 0.80);
+font-family: "TBC Contractica";
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+position:absolute;
+top:5px;
+
+
+}
+.line{
+  width: 257px;
+height: 1px;
+
+background: rgba(255, 255, 255, 0.40);
+margin-top: 30px;;
+}
+.boxName{
+  width: auto;
+height: 30px;
+flex-shrink: 0;
+border-radius: 6px;
+background: #001519;
+}
+@media screen and (max-width: 768px) {
+  .chatContainer {
+    width:100%;
+    margin-left:20px;
+    padding: 0;
+    box-sizing: border-box;
+    margin-top: 150px;;
+   
+  }
+  .part2{
+  width:50%;
+  }
+  .part1{
+     width:50%;
+  }
+  .part1 h3{
+    font-size: 12px;
+   padding-left: 100px;;
+  }
+  .part1 span{
+    font-size: 10px;;
+    padding-left: 100px;;
+  }
+  .send{
+     width: 150px!important;
+     left:19px;
+  }
+  .input{
+    width:80px;
+  }
+  .send span{
+  margin-left: -50px;;
+  font-size: 8px;;
+  }
+
+}

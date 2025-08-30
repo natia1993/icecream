@@ -1,0 +1,125 @@
+.infoContainer{
+width: 369px;
+height: 369px;
+border-radius: 12px;
+background: #003A46;
+position:absolute;
+border:1px solid white;
+top:60px;
+display: flex;
+flex-direction: column;
+
+padding:0;
+box-sizing: 0;
+
+}
+.h2{
+color: #FFF;
+font-family: "TBC Contractica CAPS";
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+margin:0;
+padding:0;
+box-sizing: 0;
+margin-left: 10px;
+margin-top: 15px;;
+
+
+
+}
+.children{
+  display: flex;
+  flex-direction: column;
+  gap:10px;;
+ position:absolute;
+ left:15px;
+ top:50px;
+}
+.h3{
+  color: #FFF;
+font-family: "TBC Contractica CAPS";
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+margin:0;
+padding:0;
+box-sizing: 0;
+
+}
+.span{
+color: rgba(255, 255, 255, 0.80);
+font-family: "TBC Contractica";
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+margin:0;
+padding:0;
+box-sizing: 0;
+}
+.green{
+ color:#04FF80;
+font-family: "TBC Contractica CAPS";
+font-size: 12px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+display:flex;
+gap:1px;
+cursor:pointer;
+margin:0;
+padding:0;
+box-sizing: 0;
+}
+.green svg, .yellow svg, .red svg{
+  width: 18px;
+height: 18px;
+flex-shrink: 0;
+cursor:pointer;
+
+margin:0;
+padding:0;
+box-sizing: 0;
+}
+.yellow{
+ color: #FFF70F!important;
+  font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+width: 104px;
+height: 16px;
+flex-shrink: 0;
+display:flex;
+gap:1px;
+cursor:pointer;
+margin:0;
+padding:0;
+box-sizing: 0;
+}
+.red{
+ color: #F00!important;
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+width: 104px;
+height: 16px;
+flex-shrink: 0;
+line-height: normal;
+display:flex;
+gap:1px;
+cursor:pointer;
+margin:0;
+padding:0;
+box-sizing: 0;
+}
+.svg{
+  width: 18px;
+height: 18px;
+flex-shrink: 0;
+}

@@ -1,0 +1,154 @@
+/* General container for the parent section */
+.parent {
+  position: absolute;
+  margin: 0 auto;
+  width: 807px;
+  height: 453px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  background: #04AED2;
+  box-shadow: 0px 1px 2px -1px rgba(0, 0, 0, 0.10), 0px 1px 3px 0px rgba(0, 0, 0, 0.10);
+}
+
+/* Flex container for the child elements inside the parent */
+.parentflex {
+  display: flex;
+  gap: 200px;
+  padding-left: 23px;
+}
+
+/* Title styles */
+.h2, .h2I {
+  color: #FFF;
+  font-family: "TBC Contractica CAPS";
+  font-size: 18px;
+  font-weight: 500;
+  line-height: normal;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  margin-bottom: 30px;
+}
+
+/* Absolute positioning for .h2I */
+.h2I {
+  position: absolute;
+}
+
+/* Strong text styling */
+.strong {
+  color: #FFF;
+  font-family: "TBC Contractica CAPS";
+  font-size: 14px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+/* Paragraph text styling */
+.p, .pH {
+  color: rgba(255, 255, 255, 0.80);
+  font-family: "TBC Contractica CAPS";
+  font-size: 12px;
+  font-weight: 300;
+  line-height: normal;
+}
+
+/* Absolute positioning for .pH */
+.pH {
+  position: absolute;
+  top: 15px;
+}
+
+/* Action container styling */
+.action {
+  width: 296px;
+  height: 192px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #003A46;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  gap: 13px;
+  margin-top: 69px;
+  padding-left: 20px;
+}
+
+/* Heading inside the action container */
+.h1text {
+  color: #FFF;
+  font-family: "TBC Contractica CAPS";
+  font-size: 18px;
+  font-weight: 300;
+  line-height: normal;
+  margin: 0;
+  padding: 0;
+  width: 192px;
+  height: 44px;
+}
+
+/* History container */
+.history {
+  height: 102px;
+  width: 260px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  padding-left: 23px;
+  position: relative; /* Keeps history in normal flow */
+  top: 0; /* Keeps history in place */
+  flex-shrink: 0; /* Prevents shrinking */
+}
+
+/* History heading text */
+.h3text {
+  color: rgba(255, 255, 255, 0.70);
+  font-family: "TBC Contractica CAPS";
+  font-size: 14px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+/* Save button styling */
+.saveButton {
+  background-color: #04AED2;
+  border: 1px solid rgb(33, 3, 88);
+  cursor: pointer;
+}
+
+.saveButton:hover {
+  background-color: #124ee692;
+}
+
+/* Input field for role editing */
+.input {
+  display: flex;
+  gap: 2px;
+  position: relative; /* Ensures input stays in the correct place */
+  margin-top: 10px;
+}
+
+.roleInput {
+  background-color: rgba(1, 37, 25, 0.212);
+  border: 1px solid blue;
+  color: white;
+}
+
+.roleInput:focus {
+  outline: none;
+}
+
+/* Specific absolute positioning for .h2I and .pH */
+.h2I {
+  position: absolute;
+  top: 0; /* Aligns the heading at the top of history section */
+  left: 23px; /* Aligns the heading to the left padding */
+}
+
+.pH {
+  position: absolute;
+  top: 30px; /* Keeps the paragraph below the heading */
+  left: 23px; /* Aligns the paragraph under the heading */
+}

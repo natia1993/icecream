@@ -1,0 +1,63 @@
+
+  [
+  {
+    "id": 1,
+    "name": "გიორგი",
+    "role": "მენეჯერი",
+    "status": "აქტიური",
+    "fullname": "გიორგი კალანდაძე",
+    "email": "giorgi.kalandadze@company.com",
+    "number": "591 12 21 12",
+    "history": "10:45 AM – დაამატა ახალი შეკვეთა #1245\n10:30 AM – განაახლა ინვენტარის სტატუსი (Low Stock Alert)\n10:15 AM – დაარედაქტირა ინგრედიენტის მონაცემები"
+  },
+  {
+    "id": 2,
+    "name": "ნიკა",
+    "role": "დისტრიბუტორი",
+    "status": "გასული",
+    "fullname": "ნიკა გიორგაძე",
+    "email": "nika.giorgadze@company.com",
+    "number": "591 34 56 78",
+    "history": "11:00 AM – დაამატა ახალი შეკვეთა #5678\n10:20 AM – დაარედაქტირა ფიქსირებული ფასები"
+  },
+  {
+    "id": 3,
+    "name": "ნინი",
+    "role": "გაყიდვები",
+    "status": "გასული",
+    "fullname": "ნინი ქამარაშვილი",
+    "email": "nini.kamarashvili@company.com",
+    "number": "591 78 90 12",
+    "history": "09:50 AM – განაახლა შეკვეთის სტატუსი #2345\n09:30 AM – დაამატა ახალი პროდუქტები"
+  },
+  {
+    "id": 4,
+    "name": "ნინი",
+    "role": "გაყიდვები",
+    "status": "გასული",
+    "fullname": "ნინი თარაშვილი",
+    "email": "nini.tarashvili@company.com",
+    "number": "591 65 43 21",
+    "history": "12:30 PM – გამგზავნა შეკვეთა #7890\n11:40 AM – დაარედაქტირა ფასები (Promotion)"
+  },
+  {
+    "id": 5,
+    "name": "ნინი",
+    "role": "გაყიდვები",
+    "status": "გასული",
+    "fullname": "ნინი ფაცაცია",
+    "email": "nini.fatsatsia@company.com",
+    "number": "591 56 78 90",
+    "history": "08:50 AM – განაახლა შეკვეთა #8901\n08:30 AM – გამგზავნა დელივერი შეკვეთა"
+  },
+  {
+    "id": 6,
+    "name": "ნინი",
+    "role": "გაყიდვები",
+    "status": "გასული",
+    "fullname": "ნინი ჩხაიძე",
+    "email": "nini.chkhaidze@company.com",
+    "number": "591 43 21"
+  }
+
+]

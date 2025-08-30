@@ -1,0 +1,246 @@
+.secparent {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  height: 500px;
+  margin-top: 18px;
+}
+.card {
+  background-color: #003a46;
+  border-radius: 6px;
+  padding: 30px;
+  width: 807px;
+  box-sizing: border-box;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.headPar {
+  margin-bottom: 8px;
+}
+.headchart {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+  color: #FFF;
+font-family: "TBC Contractica CAPS";
+font-size: 18px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+.details{
+  width: 767px;
+height: 44px;
+flex-shrink: 0;
+border-radius: 6px;
+opacity: 0.3;
+background: #858585;
+color:white;
+display:grid;
+grid-template-columns: 1fr 180px 180px 120px 100px;
+margin-top:22px;
+}
+.info{
+  display:grid;
+  grid-template-columns: 1fr 180px 190px 150px 75px;;
+}
+.orderNumber{
+color: #FFF;
+font-family: "TBC Contractica";
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.green{
+ color:#04FF80;
+font-family: "TBC Contractica CAPS";
+font-size: 12px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+display:flex;
+gap:1px;
+cursor:pointer
+}
+.green svg, .yellow svg, .red svg{
+  width: 18px;
+height: 18px;
+flex-shrink: 0;
+cursor:pointer
+
+}
+.yellow{
+ color: #FFF70F!important;
+  font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+width: 104px;
+height: 16px;
+flex-shrink: 0;
+display:flex;
+gap:1px;
+cursor:pointer;
+}
+.red{
+ color: #F00!important;
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+width: 104px;
+height: 16px;
+flex-shrink: 0;
+line-height: normal;
+display:flex;
+gap:1px;
+cursor:pointer
+}
+.svg{
+  width: 18px;
+height: 18px;
+flex-shrink: 0;
+}
+.product{
+ color: #FFF;
+font-family: "TBC Contractica";
+font-size: 12px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+.address{
+color: rgba(255, 255, 255, 0.80);
+font-family: "TBC Contractica";
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+}
+.detailBox{
+border:1px solid white;
+text-align: center;
+ width: 67px;
+height: 24px;
+flex-shrink: 0;
+border-radius: 6px;
+border: 0.5px solid #000;
+display: flex;
+justify-content: center;
+align-items:center;
+cursor:pointer;
+color: #FFF;
+text-align: center;
+font-family: "TBC Contractica";
+font-size: 12px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+@media (max-width: 768px) {
+  .secparent {
+    height: auto; /* Let it adjust dynamically */
+    padding: 20px; /* Some space around the content */
+  }
+
+  .card {
+    width: 100%; /* Card takes full width of the screen */
+    padding: 20px; /* Reduced padding */
+  }
+
+  .details {
+    width: 100%;
+    grid-template-columns: 1fr 120px 120px 80px 60px; /* Adjust grid items for smaller screens */
+  }
+
+  .info {
+    grid-template-columns: 1fr 120px 150px 120px 60px; /* Adjust info columns for smaller screens */
+  }
+
+  .headchart {
+    font-size: 16px; /* Smaller font size for the heading */
+  }
+
+  .green, .yellow, .red {
+    font-size: 10px; /* Smaller font size */
+  }
+
+  .green svg, .yellow svg, .red svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .product, .orderNumber, .address {
+    font-size: 10px; /* Smaller font for text */
+  }
+
+  .detailBox {
+    width: 50px;
+    height: 20px; /* Reduced size of the detail box */
+    font-size: 10px;
+  }
+}
+
+/* Media Query - Mobile (max-width: 350px) */
+@media (max-width: 350px) {
+  .secparent {
+    height: auto;
+    padding: 10px; /* Extra small padding */
+  }
+
+  .card {
+    width: 100%; /* Full width card */
+    padding: 10px; /* Less padding */
+    position: absolute;
+    left:0;
+    top:200px;;
+  }
+
+  .details {
+    width: 100%;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr /* Even smaller grid items */
+  }
+  .details span{
+    font-size:10px;
+  }
+
+  .info {
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  }
+  .info{
+    text-align: center;
+  }
+
+  .headchart {
+    font-size: 14px; /* Much smaller font */
+  }
+
+  .green, .yellow, .red {
+    font-size: 8px; /* Tiny font size for mobile */
+    text-align: center;
+
+  }
+  .yellow,.red{
+    padding-left: 30%;;
+  }
+
+  .green svg, .yellow svg, .red svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .product, .orderNumber, .address {
+    font-size: 8px; /* Tiny font for text */
+  }
+
+  .detailBox {
+    width: 40px;
+    height: 18px; /* Much smaller detail box */
+    font-size: 8px;
+  }
+}

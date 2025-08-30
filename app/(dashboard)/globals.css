@@ -10,3 +10,25 @@
 .main-section{
     background-color:#F8E7F3 
 }
+/* Global CSS */
+.catalog-container {
+  display: block; /* By default visible */
+}
+
+.carousel-container {
+  display: none; /* Initially hidden */
+}
+
+/* Responsive CSS */
+
+@media (max-width: 768px) {
+  .carousel-container {
+    display: block; /* Show Carousel on small screens */
+    
+  
+  }
+
+  .catalog-container {
+    display: none; /* Hide Catalog on small screens */
+  }
+}

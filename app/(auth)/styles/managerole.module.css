@@ -1,0 +1,111 @@
+.secparent {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+ 
+}
+.card {
+  background-color: #003a46;
+  border-radius: 6px;
+  padding: 20px;
+  width: 807px;
+  box-sizing: border-box;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.headPar {
+  margin-bottom: 8px;
+}
+.headchart {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+}
+.users {
+  display: grid;
+  grid-template-columns: 1fr 230px 200px 83px;
+  gap: 20px; /* General gap between items */
+}
+.circlesvg{
+  width: 16px;
+height: 16px;
+flex-shrink: 0;
+}
+.statusdiv{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  gap:1.8px;
+}
+.userName{
+   border:1px solid white;
+   width: 89px;
+height: 30px;
+flex-shrink: 0;
+text-align: center;
+cursor:pointer;
+}
+.userName:hover {
+  background-color: #04AED2; /* Light sky blue */
+  color: white; /* Optional: To ensure the text remains visible on hover */
+}
+.hr{
+width: 767px;
+height: 1px;
+opacity: 0.4;
+background: #E0E6ED;
+position:absolute;
+
+}
+.secparent{
+ 
+  background-color: #F8E7F3;
+}
+
+.mainChoise{
+ display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 48px;
+  width: 100%;
+  width: 767px;
+ height: 44px;
+ flex-shrink: 0;
+ border-radius: 6px;
+ opacity: 0.3;
+ background: #858585;
+ margin:0 auto;
+}
+@media (max-width:768px){
+  .card{
+    width:100%;
+    position: absolute;
+    top:350px;
+    left:0;
+    
+  }
+   .mainChoise {
+    width: auto; /* Remove width */
+    gap: 15px; /* Remove gap */
+  }
+ .users {
+    grid-template-columns: 1fr 1fr 1fr 1fr; /* 4 equal-width columns for tablet */
+    gap: 8px; /* Smaller gap */
+  }
+  .hr{
+   width:90%;
+  }
+  .users span{
+    overflow: hidden;
+    width:80px;
+    display: inline-block;
+    font-size: 12px;;
+  }
+  .headchart{
+    font-size:20px;
+  }
+}

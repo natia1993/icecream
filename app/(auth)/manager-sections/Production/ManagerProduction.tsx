@@ -46,7 +46,7 @@ export default function ManagerProduction() {
             <h2 className={styles.headchart}>წარმოების მართვა</h2>
           </div>
 
-          <section>
+          <section className={styles.section}>
             <div className={styles.mainBox}>
               <span>წარმოების ეტაპი</span>
               <span>სტატუსი</span>

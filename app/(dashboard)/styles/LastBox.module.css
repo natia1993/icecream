@@ -1,0 +1,245 @@
+/* LastBox.module.css */
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  min-height: 100vh;
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.content {
+  display: flex;
+  gap: 65px;
+  justify-content: center;
+  align-items: center;
+  height: 521px;
+  width: 1120px;
+  border-radius: 16px;
+   margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.textBox {
+  width: 498px;
+  height: 521px;
+  display: flex;
+  flex-direction: column;
+  color: black;
+   margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.title {
+  height: 100px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #04AED2;
+font-family: "TBC Contractica CAPS";
+font-size: 32px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+ margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.description {
+  height: 134px;
+  text-align: left;
+  line-height: 1.5;
+   margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.addressList {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+   margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.addressItem {
+  display: flex;
+  align-items: center;
+   margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.addressItem svg {
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+   margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.imageContainer {
+  width: 440px;
+  height: 523px;
+  position: relative;
+}
+
+.cookerImage {
+ max-width: 380px;
+ width:100%;
+  height: 348px;
+  border-radius: 16px;
+   margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.mapPin {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 999;
+   margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.mapPinSmall {
+  position: absolute;
+  top: 20px;
+  left: 100px;
+  width: 41.326px;
+  height: 48px;
+   flex-shrink: 0;
+    margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+
+@media (max-width:768px){
+  .content{
+    flex-direction:column;
+   max-width: 424px;
+height: 756px;
+flex-shrink: 0;
+gap:20px;
+  }
+  .textBox {
+  width: 498px;
+  height: 521px;
+  display: flex;
+  flex-direction: column;
+  color: black;
+   margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+.title span:first-child{
+  color: #04AED2;
+font-family: "TBC Contractica CAPS";
+font-size: 27px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+}
+.title span:nth-child(2){
+ color: #001519;
+font-family: "TBC Contractica CAPS";
+font-size: 27px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+}
+.title{
+  display:flex;
+  flex-direction: column;
+ margin-left:80px;
+ width:100%;
+ /* max-width:388px; */
+}
+.description{
+  width: 100%;
+  margin-left: 80px;;
+}
+.addressItem {
+ margin-left:80px;
+}
+
+.imageContainer {
+  width:100%;
+ max-width: 368px;
+ height: 344px;
+ flex-shrink: 0;
+}
+ .addressList {
+    width: 100%; /* ან სხვა საჭირო ზომა */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  .textBox{
+    width:100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+}
+@media (max-width:320px){
+  .title{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   padding-left: 10px;;
+  }
+ 
+  .description{
+    width:100%;
+    width:310px;
+    /* margin-left: 100px;; */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    padding-left: 10px;
+  }
+  .imageContainer{
+    max-width: 320px;
+    width:100%;;
+  }
+  .cookerImage{
+    max-width: 320px;
+    width:100%;
+    padding-left: 10px;;
+  }
+  .addressItem{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+    width: 100%;
+   
+    
+  }
+  .content{
+    max-width: 320px;;
+  }
+  .addressList{
+    width:100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+   .textBox{
+    width:320px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+}

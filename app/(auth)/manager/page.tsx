@@ -21,6 +21,8 @@ export default function Page() {
     if (email === managerEmail && password === managerPassword) {
       // მენეჯერისთვის რუტი
       router.push('/ManagerPage');
+    }else{
+      alert("არასწორი მომხმარებელი ან პაროლი")
     }
   };
 

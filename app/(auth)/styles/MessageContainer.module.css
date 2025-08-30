@@ -1,0 +1,132 @@
+.container h1{
+color: #FFF;
+font-family: "TBC Contractica CAPS";
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+margin:0;
+padding:0;
+box-sizing: border-box;
+}
+.container{
+  display:flex;
+  flex-direction: column;
+  gap:8px;
+  justify-content: center;
+ margin-left:20px;
+
+}
+.user{
+  display:flex;
+  gap:2px;
+ 
+
+}
+.input{
+  width:100%;
+  height:100%;
+  border: none;
+  background-color: black;
+  border-radius: 6px;
+  color:white;
+  border:none
+}
+.input:focus{
+    outline: none;
+}
+.span{
+color: rgba(255, 255, 255, 0.70);
+font-family: "TBC Contractica";
+font-size: 14px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.container p{
+  color: #FFF;
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+margin:0;
+padding:0;
+box-sizing: border-box;
+}
+.shetyobineba{
+  width: 387px;
+height: 51px;
+flex-shrink: 0;
+border-radius: 6px;
+background: #001519;
+margin:0;
+padding:0;
+box-sizing: border-box;
+
+}
+.container button:first-child {
+  width: 122px;
+height: 36px;
+flex-shrink: 0;
+border-radius: 6px;
+background: #001519;
+color: rgba(255, 255, 255, 0.90);
+font-family: "TBC Contractica CAPS";
+font-size: 14px;
+font-style: normal;
+font-weight: 900;
+line-height: normal;
+margin:0;
+padding:0;
+box-sizing: border-box;
+display: flex;
+align-items: center;
+justify-content: center;
+gap:3px;
+cursor:pointer;
+}
+.container button:nth-child(2){
+  width: 122px;
+height: 36px;
+flex-shrink: 0;
+border-radius: 6px;
+border: 1px solid rgba(255, 255, 255, 0.80);
+background-color: transparent;
+margin:0;
+padding:0;
+box-sizing: border-box;
+display: flex;
+align-items: center;
+justify-content: center;
+gap:3px;
+cursor:pointer;
+}
+.buttons{
+  display:flex;
+  gap:10px;
+  margin: 0 auto;
+}
+.sent{
+  margin: 100px auto;
+  font-size: 20px;
+  color:white;;
+  display: flex;
+  flex-direction: column;
+  gap:50px;;
+ 
+}
+@media (max-width:768px){
+ .input{
+  width:100%;
+ }
+ .shetyobineba{
+  width:100%;
+ }
+ .buttons button:first-child{
+     width:auto;
+ }
+ .buttons button:nth-child(2){
+     width:auto;
+ }
+}

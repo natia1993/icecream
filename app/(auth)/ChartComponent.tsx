@@ -1,8 +1,35 @@
 'use client';
 
+import React, { useState, useEffect } from 'react';
 import ReactECharts from 'echarts-for-react';
 
 export default function MyChart() {
+  // რომელი ზომებიც უნდა გამოისახოს
+  const [chartSize, setChartSize] = useState({ height: 287.94, width: 422 });
+
+  // როცა რეზოლუცია იცვლება, ვიწყებთ ხელახლა აღრიცხვას
+  useEffect(() => {
+    const handleResize = () => {
+      // აქ შეგვიძლია განსაზღვროთ ზომები ეკრანის მიხედვით
+      if (window.innerWidth < 600) {
+        setChartSize({ height: 200, width: 300 });
+      } else if (window.innerWidth >= 600 && window.innerWidth < 1000) {
+        setChartSize({ height: 250, width: 350 });
+      } else {
+        setChartSize({ height: 287.94, width: 320 });
+      }
+    };
+
+    // დამატება რეზოლუციის ცვლილების აქსესი
+    window.addEventListener('resize', handleResize);
+    
+    // თავდაპირველადაც უნდა გავატაროთ
+    handleResize();
+
+    // ამოღება როცა კომპონენტი გაიხურება
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
+
   const option = {
     tooltip: {
       trigger: 'axis'
@@ -25,10 +52,9 @@ export default function MyChart() {
       textStyle: {
         rich: {
           milk: {
-             color: '#B2DF8A',
+            color: '#B2DF8A',
             fontFamily: 'BPG Glaho',
             fontSize: 12
-          
           },
           straw: {
             color: '#A6CEE3',
@@ -36,7 +62,7 @@ export default function MyChart() {
             fontSize: 12
           },
           sugar: {
-             color: '#1F78B4',
+            color: '#1F78B4',
             fontFamily: 'BPG Glaho',
             fontSize: 12
           }
@@ -60,13 +86,13 @@ export default function MyChart() {
       },
       axisLabel: {
         color: '#ffffff',
-       formatter: function(value: string) {
-            if (value.trim() === "8 აპრილი") {
+        formatter: function(value: string) {
+          if (value.trim() === "8 აპრილი") {
             return "8 აპრილი";
-             } else {
+          } else {
             return "";
-           }
           }
+        }
       }
     },
     yAxis: {
@@ -88,7 +114,7 @@ export default function MyChart() {
     series: [
       {
         name: 'რძე',
-        data: [105, 150,  150],
+        data: [105, 150, 150],
         type: 'line',
         smooth: true,
         lineStyle: {
@@ -116,8 +142,7 @@ export default function MyChart() {
           itemStyle: {
             color: '#B2DF8A'
           },
-          data: [{ name: 'მონიშვნა',  xAxis: '8 აპრილი', yAxis: 80 }]
-          // value 80 წავშალე
+          data: [{ name: 'მონიშვნა', xAxis: '8 აპრილი', yAxis: 80 }]
         }
       },
       {
@@ -134,13 +159,12 @@ export default function MyChart() {
           itemStyle: {
             color: '#A6CEE3'
           },
-          data: [{ name: 'მონიშვნა',  xAxis: '8 აპრილი', yAxis: 180 }]
-          // value 180 წავშალე
+          data: [{ name: 'მონიშვნა', xAxis: '8 აპრილი', yAxis: 180 }]
         }
       },
       {
         name: 'შაქარი',
-        data: [10, 210, 30, ],
+        data: [10, 210, 30],
         type: 'line',
         smooth: true,
         lineStyle: {
@@ -153,11 +177,22 @@ export default function MyChart() {
             color: '#1F78B4'
           },
           data: [{ name: 'მონიშვნა', xAxis: '8 აპრილი', yAxis: 300 }]
-          // value 300 წავშალე
         }
       }
     ]
   };
 
-  return <ReactECharts option={option} style={{ height: '287.94px', width:'422px', maxWidth:'800px', margin:'68px auto', backgroundColor:"#001519", borderRadius:"6px"}} />;
-}  
+  return (
+    <ReactECharts
+      option={option}
+      style={{
+        height: `${chartSize.height}px`,
+        width: `${chartSize.width}px`,
+        maxWidth: '800px',
+        margin: '68px auto',
+        backgroundColor: "#001519",
+        borderRadius: "6px"
+      }}
+    />
+  );
+}

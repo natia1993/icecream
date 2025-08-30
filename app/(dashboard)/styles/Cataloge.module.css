@@ -53,3 +53,24 @@ line-height: normal;
 height: 68px;
 flex-shrink: 0;
 }
+@media (max-width:768px){
+  .cataloge1{
+   max-width: 768px;
+  height: 318.283px;;
+  overflow:hidden;
+  }
+  .imageProducts{
+    width: 231.438px;
+height: 196.18px;
+flex-shrink: 0;
+  }
+  .items{
+   width: 231.438px;
+height: 308.283px;
+flex-shrink: 0;
+  }
+  .arrow{
+    right:0;
+    position:absolute;
+  }
+}

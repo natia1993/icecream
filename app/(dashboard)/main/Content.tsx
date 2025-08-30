@@ -8,7 +8,7 @@ export default function Content() {
     {` ${styles.div} flex justify-center  `} 
     >
        <div className={`${styles['parent-box']} flex gap-[59px] justify-center items-center bg-[#001519] `}>
-       <div className="w-[440px] h-[523px] flex-shrink-0 bg-[#003A46] relative " >
+       <div className={` ${styles.icecream} w-[440px] h-[523px] flex-shrink-0 bg-[#003A46] relative `}>
                                                        
            <h3 className={styles.product}>ჩვენი პროდუქცია</h3>
              <Image className={styles.escimo}
@@ -21,7 +21,7 @@ export default function Content() {
             ნატურალური ინგრედიენტები, მრავალფეროვანი გემოები და გამორჩეული ტექსტურა — ნაყინი, რომელიც სიამოვნებას მოგანიჭებთ.
           </p>
        </div>
-       <div className="w-[440px] h-[523px] flex-shrink-0 bg-[#003A46] relative " >
+       <div className={` ${styles.icecream} w-[440px] h-[523px] flex-shrink-0 bg-[#003A46] relative `} >
           <h3 className={styles.product}>ჩვენი მისია</h3>
           <Image  className={styles.escimo}
             src="/friends.jpg"

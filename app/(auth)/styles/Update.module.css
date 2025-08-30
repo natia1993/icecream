@@ -48,7 +48,7 @@ flex-shrink: 0;
  width: 767px;
   height: 44px;
   display: grid;
-  grid-template-columns: 1fr 100px 120px 106px;
+  grid-template-columns: 1fr 109px 250px 150px;
   gap: 10px;
   background: #858585;
   border-radius: 6px;
@@ -57,6 +57,7 @@ flex-shrink: 0;
   font-family: "TBC Contractica CAPS", sans-serif;
   font-size: 14px;
   font-weight: 300;
+  text-align: center;
    /* ნელი წასვლა */
 }
 
@@ -195,4 +196,80 @@ line-height: normal;
 margin:0;
 padding:0;
 border-radius: border-box;
+}
+@media (max-width:768px){
+  .secparent{
+    position: absolute;
+    top:400px;
+    left:0px;
+    width:100%;
+
+  }
+  .mainBox{
+    width:100%;;
+   grid-template-columns: 1fr 89px 140px 50px;
+  }
+  .container{
+      width:100%;;
+   grid-template-columns: 1fr 89px 100px 20px;
+   margin-left: -50px;;
+  }
+  .container span{
+    font-size: 12px;;
+  }
+  .box{
+    position: absolute;
+    z-index:999;
+    top:-330px;
+    left:-10px;
+    width: 100%;
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+padding-left:50px;
+border:3px solid rgb(168, 168, 205)
+  }
+  .buttons{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    margin-left:-30px;;
+  }
+  
+}
+@media (max-width:350px){
+  .secparent{
+    position: absolute;
+    top:400px;
+    left:0px;
+    width:100%;
+
+  }
+  .mainBox{
+    width:100%;;
+   grid-template-columns: 1fr 70px 120px 50px;
+  }
+  .container{
+      width:100%;;
+   grid-template-columns: 1fr 89px 100px 20px;
+   margin-left: -50px;;
+  }
+  .container span{
+    font-size: 12px;;
+  }
+  .box{
+    position: absolute;
+    z-index:999;
+    top:-330px;
+    left:-10px;
+    width: 100%;
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+padding-left:50px;
+border:3px solid rgb(168, 168, 205)
+  }
+  
 }

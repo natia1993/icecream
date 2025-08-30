@@ -24,7 +24,7 @@ export default function Page() {
 
     if (user) {
       // მონაცემები სწორია - გადავიყვანოთ დისტრიბუტორის პანელზე
-      router.push('/distributor-dashboard');  // Next.js router used to redirect
+      router.push('/gayidvebiPage');  // Next.js router used to redirect
     } else {
       // თუ მონაცემები არასწორია - ალერტი
       alert('არასწორი ელ-ფოსტა ან პაროლი');
@@ -33,6 +33,7 @@ export default function Page() {
 
   return (
     <>
+    <section className={styles.mainBox}>
       <header className={styles.color}>
         <div>გაყიდვების გუნდი</div>
         <div><Link className={styles.ukan} href="/">უკან</Link></div>
@@ -66,6 +67,7 @@ export default function Page() {
           <button className={styles.button} type="submit">შესვლა</button>
         </form>
       </div>
+      </section>
     </>
   );
 }

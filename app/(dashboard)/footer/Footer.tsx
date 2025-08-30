@@ -3,10 +3,10 @@ import styles from '../styles/Foote.module.css';
 
 export default function Footer() {
   return (
-    <section className="bg-[#001519]">
-      <div className="flex gap-[189px] w-full justify-around py-10">
+    <section className={`${styles.parent} bg-[#001519]`}>
+      <div className={` ${styles.mainContainer} `}>
        
-        <div className="flex flex-col gap-[20px]">
+        <div className={`${styles.container}`}>
         
           <svg xmlns="http://www.w3.org/2000/svg" width="42" height="28" viewBox="0 0 42 28" fill="none">
           <g clipPath="url(#clip0_79_339)">
@@ -26,7 +26,7 @@ export default function Footer() {
 </svg>
 
         
-          <p className={`${styles.text} w-[416px]`}>
+          <p className={`${styles.text} `}>
             ჩვენ ვქმნით ნაყინის უნიკალურ გამოცდილებას — ყოველ ქილაში ახალი გემო და სიხარულია.
             იყავით პირველები, ვინც გაიგებს ჩვენს სიახლეებს და სპეციალურ შეთავაზებებს.
           </p>
@@ -43,7 +43,7 @@ export default function Footer() {
         </div>
 
         {/* კონტაქტი და სხვა ბმულები */}
-        <div className={`${styles.gamogvyevi} flex flex-col gap-[10px]`}>
+        <div className={`${styles.gamogvyevi} `}>
           <span className={styles.span}>დაგვიკავშირდით</span>
           <ul className="flex flex-col gap-2">
             <li className="flex gap-2 items-center">
@@ -69,7 +69,7 @@ export default function Footer() {
           </ul>
 
           {/* Footer ბმულები */}
-          <div className={`${styles.content} w-full flex justify-end gap-[30px] text-[#C7C7C7] h-[65px] mt-4`}>
+          <div className={`${styles.content}`}>
             <div>მხარდაჭერა</div>
             <div>სერვისები</div>
             <div>წესები და პირობები</div>

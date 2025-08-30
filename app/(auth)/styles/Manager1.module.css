@@ -285,3 +285,122 @@ line-height: normal;
  
 }
 
+@media (max-width: 768px) {
+  .secparent {
+    width: 80%;
+    padding: 10px;
+    position:absolute;
+    left:5%;
+    top:300px;
+    margin:0 auto;
+  
+  
+   
+  }
+
+  .mychart{
+    width:100%;
+    margin-left:-30px;
+    
+  }
+  .section{
+    max-width: 300px;;
+    width:100%;
+    
+  }
+  .mainSection{
+    width:100%;
+    
+  }
+  .headbox{
+    height:100vh;
+    margin-left:-180px;
+  }
+  .parentdafa{
+    width:100%;
+   margin-left:5%;
+  }
+  .flex{
+    max-width: 231px;
+    width:100%;
+    position:absolute;
+    left:7%;
+    ;
+  }
+ .incointer{
+  width:100%;
+ }
+  .card {
+    width: 100%;
+    padding: 10px;
+    height:100vh;
+    margin-top:30px;
+   
+  }
+  .headPar {
+    flex-direction: column;
+    align-items: start;
+  
+  
+  }
+  .headchart {
+    font-size: 14px;
+  }
+  .headchart1 {
+    font-size: 12px;
+  }
+  .headchart2 {
+    font-size: 10px;
+  }
+  .body{
+  background-color: #F8E7F3;
+  height:150vh;
+}
+  
+  .infoBox {
+    width: 100%;
+    padding: 10px;
+    font-size: 12px;
+  }
+  .infoBox1 {
+    font-size: 12px;
+    text-align: left;
+  }
+  .circle {
+    width: 15px;
+    height: 15px;
+    top: -8px;
+  }
+ 
+}
+@media (min-width: 320px) and (max-width: 400px) {
+  .headbox{
+    height:100vh;
+    margin-left:0px;
+  }
+}
+@media (min-width: 200px) and (max-width: 320px) {
+  .headbox{
+    height:100vh;
+    margin-left:5px;
+  }
+  
+}
+@media (min-width: 412px) and (max-width: 768px) {
+  .headbox{
+    height:100vh;
+    margin-left:-40px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+  .headbox{
+    height:100vh;
+    margin-left:-240px;
+  }
+}
+@media (min-width: 400px) and (max-width: 420px) {
+  .headbox{
+    height:100vh;
+    margin-left:-50px;
+  }
+}
