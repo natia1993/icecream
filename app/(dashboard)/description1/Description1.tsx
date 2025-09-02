@@ -5,6 +5,7 @@ import styles from "../styles/Description.module.css"
 export default function Description1() {
   return (
     // მთლიანი გვერდი, შუაში დალაგებული
+    <section id="history">
     <div className={styles.container}>
       
       {/* მთავარი ყუთი */}
@@ -38,5 +39,6 @@ export default function Description1() {
 
       </div>
     </div>
+    </section>
   )
 }

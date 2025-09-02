@@ -42,7 +42,9 @@ export default function Description() {
     };
 
   return (
+    <section >
     <div
+   
       className={`${styles.main} flex justify-center `}
     >
       <div>
@@ -144,5 +146,6 @@ export default function Description() {
           </div>
         )}
     </div>
+    </section>
   );
 }

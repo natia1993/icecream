@@ -3,7 +3,7 @@ import styles from '../styles/Foote.module.css';
 
 export default function Footer() {
   return (
-    <section className={`${styles.parent} bg-[#001519]`}>
+    <section id="contact" className={`${styles.parent} bg-[#001519]`}>
       <div className={` ${styles.mainContainer} `}>
        
         <div className={`${styles.container}`}>

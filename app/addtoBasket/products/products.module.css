@@ -1,0 +1,188 @@
+.ice{
+  display:flex;
+  flex-wrap: wrap;
+  gap:80px;
+  justify-content: center;
+  position: absolute;
+  top:290px;
+
+}
+.iceimg{
+  width:350px;
+  height:400px;
+  border-radius: 20px;
+  box-shadow: 0 5px 30px rgb(169, 59, 77);;
+}
+.parentBox{
+  background-color: #F8E7F3;
+  height:250vh;
+ 
+}
+.colorPrice{
+  color:rgb(215, 8, 43);
+  font-size: 18px;;
+}
+.title{
+  font-family:"Story Script";
+  color:rgb(91, 12, 25);
+  position:absolute;
+  left:40%;
+  font-size:40px;
+  top:100px;
+  display:flex;
+  gap:12px;
+  justify-content: center;
+  align-items: center;
+  cursor:pointer;
+}
+.title:hover {
+  color: rgb(170, 30, 60); /* ტონის გამუქება ან შეცვლა */
+  transform: scale(1.05); /* ოდნავ დააზუმოს */
+  transition: all 0.3s ease; /* რომ ნელა და ლამაზად იმოქმედოს */
+}
+.tinyIcon  {
+  font-size: 10px !important;
+  width: 30px !important;
+  height: 30px !important;
+  color: red!important; /* ან გამოიყენე jsx-ში */
+}
+.basket{
+ width: 30px !important;
+  height: 30px !important;
+  color: rgba(79, 6, 6, 0.845);
+  cursor:pointer;
+}
+.header{
+  display:flex;
+  justify-content: space-around;
+  justify-content: center;
+  align-items: center;
+  gap:70%;
+  background-color: rgba(236, 85, 110, 0.442);
+  height:50px;
+}
+.header span{
+  font-size: 20px;
+  color:rgb(2, 2, 69);
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+
+
+}
+.home {
+  font-size: 15px !important;
+  color: black;
+  width:30px!important;
+  height:30px!important;
+}
+.blurred {
+  filter: blur(4px);
+  opacity: 0.4;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+
+.spaceHome{
+    display: flex;
+   
+    width:60px;
+}
+.parentBox {
+  position: relative;
+}
+.ice {
+  position: relative;
+}
+.clickedPicture {
+  position: absolute;
+  top: 500px;
+  left: 300px;
+}
+.parentIces{
+  position: relative;;
+}
+.shut{
+  position: absolute;
+  right: 10px;;
+  font-size: 20px;
+  color:red;
+}
+.image{
+  margin-top: 20px;;
+}
+.iceimg:hover{
+   transform: scale(1.05);
+}
+.input{
+  color:rgb(191, 23, 51);
+  background-color: rgba(255, 192, 203, 0.284);
+ 
+}
+.input:focus{
+   outline:none;
+ 
+}
+.button{
+  margin-top:8px;
+  padding:5px 8px;
+  border:none;
+  color:pink;
+  background-color:red;
+  border-radius: 8px;
+  margin-left:30%;
+  cursor:pointer;
+}
+.button:hover{
+  font-weight:700;
+}
+.clickedPicture {
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border-radius: 8px;
+  height:480px!important;
+  padding: 10px;
+  cursor: default;
+  position: absolute;
+  z-index: 9999;
+  border: 2px solid red; /* დროებითი, რომ დაინახო */
+}
+
+.cartBox {
+  position: fixed;
+  top: 60px;
+  right: 20px;
+  width: 300px;
+  max-height: 400px;
+  overflow-y: auto;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border-radius: 8px;
+  padding: 10px;
+  z-index: 9999;
+}
+
+.cartItem {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+/* .button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+} */
+
+.input {
+  width: 100%;
+  padding: 6px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}

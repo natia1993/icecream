@@ -4,6 +4,7 @@ import styles from "../styles/LastBox.module.css";
 
 export default function Lastbox() {
   return (
+    <section id="point">
     <div className={styles.container}>
       <div className={styles.content}>
         <div className={styles.textBox}>
@@ -56,5 +57,6 @@ export default function Lastbox() {
         </div>
       </div>
     </div>
+    </section>
   );
 }

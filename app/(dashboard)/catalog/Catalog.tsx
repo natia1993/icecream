@@ -2,6 +2,7 @@ import React from "react";
 import styles from "../styles/Cataloge.module.css";
 import data from "../../ice-creams.json";
 import Image from "next/image";
+import Link  from "next/link";
 
 export default function Catalog() {
   return (
@@ -68,6 +69,7 @@ export default function Catalog() {
         <div
           className={`${styles.arrow} absolute right-[120px] top-[120px] `}
         >
+         <Link href="/addtoBasket/products">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="50"
@@ -92,6 +94,7 @@ export default function Catalog() {
               fill="#F8E7F3"
             />
           </svg>
+          </Link>
         </div>
       </div>
       <h1
@@ -154,6 +157,7 @@ export default function Catalog() {
           )
         )}
         <div className={` ${styles.arrow} absolute right-[120px] top-[120px]`}>
+          <Link href="/addtoBasket/products">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             width="50"
@@ -178,6 +182,7 @@ export default function Catalog() {
               fill="#F8E7F3"
             />
           </svg>
+          </Link>
         </div>
       </div>
     </>
