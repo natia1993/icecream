@@ -204,6 +204,7 @@ line-height: normal;
     /* Corrected to 100vw for full viewport width */
     position: absolute;
     left:-13%;;/* Adjust this value if needed */
+    width:100%;
   }
 
   .mapPin {
@@ -220,10 +221,14 @@ line-height: normal;
     top:150px;
    
   }
+  #point{
+    width:100vw;
+  }
   .title{
   position:relative;
-  left:55%;
+  left:40%;
   top:-20%;
+  font-size: 28px;
  
  
   }
@@ -232,6 +237,12 @@ line-height: normal;
   left:40%;
   
 
+  }
+  .container{
+    width:100%;
+  }
+  .content{
+    width:100%;
   }
   .mapPin{
    left:80%;
