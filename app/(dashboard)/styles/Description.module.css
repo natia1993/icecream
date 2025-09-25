@@ -297,15 +297,22 @@ margin:auto;
   margin-top: 100px;
  }
 } */
-@media (min-width: 400px) and (max-height: 850px) {
+@media (min-width: 400px) and (max-width: 700px) {
  .main{
   width: 100vw;
   height:auto;
 
  }
+ .text{
+  margin-left:5%;
+ }
  .mainSection{
    width: 100vw;
   height:auto;
+ }
+ .sheqmna{
+  padding-left:5%;
+  padding-top:2%;
  }
  .shesvla{
   position:absolute;
