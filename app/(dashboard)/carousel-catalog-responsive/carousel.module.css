@@ -124,3 +124,13 @@ z-index: 999;
     left: 30px;
   }
 }
+@media (min-width: 400px) and (max-height: 850px) {
+
+   .arrow1 {
+    right: 30px;
+    position: absolute;
+  }
+  .arrow2 {
+    left: 30px;
+  }
+}

@@ -124,7 +124,7 @@ line-height: normal;
 }
 
 
-@media (max-width:768px){
+/* @media (max-width:768px){
   .content{
     flex-direction:column;
    max-width: 424px;
@@ -164,7 +164,7 @@ line-height: normal;
  margin-left:80px;
  width:100%;
  /* max-width:388px; */
-}
+
 .description{
   width: 100%;
   margin-left: 80px;;
@@ -191,55 +191,49 @@ line-height: normal;
     padding: 0;
     box-sizing: border-box;
   }
-}
-@media (max-width:320px){
-  .title{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-   padding-left: 10px;;
+
+
+/* Corrected media query */
+@media (min-width: 400px) and (max-height: 850px) {
+  #point {
+    width: 100vw;  /* Corrected to 100vw for full viewport width */
+    position: relative;  /* Ensure the mapPin and description are positioned relative to #point */
   }
- 
-  .description{
-    width:100%;
-    width:310px;
-    /* margin-left: 100px;; */
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    padding-left: 10px;
+
+  .description {
+    /* Corrected to 100vw for full viewport width */
+    position: absolute;
+    left:-16%;;/* Adjust this value if needed */
   }
+
+  .mapPin {
+    position: absolute;
+    left: 0;  /* Positioned relative to the nearest positioned ancestor */
+  }
+  /* .cookerImage{
+    position: absolute;
+    left:-50%;;
+  } */
   .imageContainer{
-    max-width: 320px;
-    width:100%;;
-  }
-  .cookerImage{
-    max-width: 320px;
-    width:100%;
-    padding-left: 10px;;
-  }
-  .addressItem{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
   
-    width: 100%;
+    left:-50%;
+    top:150px;
    
-    
   }
-  .content{
-    max-width: 320px;;
+  .title{
+  position:relative;
+  left:55%;
+  top:-20%;
+ 
+ 
   }
   .addressList{
-    width:100%;
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    position:relative;
+  left:55%;
+  
+
   }
-   .textBox{
-    width:320px;
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  .mapPin{
+   left:80%;
   }
 }

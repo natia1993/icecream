@@ -291,8 +291,28 @@ margin:auto;
     z-index:999;
   }
 }
-@media (max-width:768px){
+/* @media (max-width:768px){
+  
  .cooker{
   margin-top: 100px;
  }
+} */
+@media (min-width: 400px) and (max-height: 850px) {
+ .main{
+  width: 100vw;
+  height:auto;
+
+ }
+ .mainSection{
+   width: 100vw;
+  height:auto;
+ }
+ .shesvla{
+  position:absolute;
+  z-index:999;
+  top:85%;
+  left:55%;
+
+ }
+ 
 }

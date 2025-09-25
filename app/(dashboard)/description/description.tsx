@@ -42,7 +42,7 @@ export default function Description() {
     };
 
   return (
-    <section >
+    <section className={`${styles.mainSection}`} >
     <div
    
       className={`${styles.main} flex justify-center `}
@@ -114,7 +114,7 @@ export default function Description() {
         className={
           styles.ice
         }
-        src="/41fa785d968940164f12309fd24dcf99594c334f.png"
+        src="/nayini2.png"
         alt="ნაყინი"
         width={
           500
